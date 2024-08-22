@@ -10,17 +10,17 @@ sudo apt install kicad
 
 * Open KiCad and choose `File > New Project...`. Select the project location.
   **Un-check "Create a new directory for the project,"** and type the project
-  name (here: `pq-cdh`). If asked for confirmation, choose "Yes" to continue.
+  name (here: `sb-cdh`). If asked for confirmation, choose "Yes" to continue.
 
 * Launch the Schematic Editor. Accept "Copy default global symbol library table
   (recommended)" if prompted. Choose `File > Page Settings...`, select
-  "Size: USLetter 8.5x11in", and press "OK."
+  "Size: USLetter 8.5x11in", and press "OK." Save the schematic.
 
 * Next, open the Symbol Editor by choosing `Tools > Symbol Editor` from the
   Schematic Editor.
 
 * Using the Symbol Editor, choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (here: `pq-cdh`).
+  "Project" scope when prompted. Enter the project name (here: `sb-cdh`).
 
 * Import the `.kicad_sym` files from the `components/` directory. New symbols
   can be obtained from `componentsearchengine.com` (free account required).
@@ -28,7 +28,7 @@ sudo apt install kicad
 
 * Open the Footprint Editor. Accept "Copy default global footprint library table
   (recommended)" if prompted. Choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (here: `pq-cdh`).
+  "Project" scope when prompted. Enter the project name (here: `sb-cdh`).
 
 * Import the `.kicad_mod` files from the `footprints/` directory. New footprints
   can be obtained from `componentsearchengine.com`. Select
