@@ -4,6 +4,7 @@ Component datasheets (`.pdf`)
 
 ## Directory Contents
 
+* [STM32L496VGT3.pdf](STM32L496VGT3.pdf): Microcontroller
 * [README.md](README.md): This document
 
 ## License
