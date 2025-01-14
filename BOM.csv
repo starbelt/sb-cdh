@@ -1,3 +1,11 @@
 label,count,id,mouser,url,description
 IC1,1,STM32L496VGT3,511-STM32L496VGT3,https://componentsearchengine.com/part-view/STM32L496VGT3/STMicroelectronics,ARM Cortex M4; 32 bit; 80 MHz; 1 MB program memory; 320 kB data RAM; 12 bit ADC; 83 I/O; 1.71 V to 3.6 V; -40 C to +125 C
+C1; C2; C3; C4; C5; C11,5,0603YC104K4T2A,581-0603YC104K4,https://componentsearchengine.com/part-view/0603YC104K4T2A/Kyocera%20AVX,0.1 uF (100 nF) +/- 10 %; 16 VDC; X7R; 1608 mm; AEC-Q200; -55 - +125 C
+C6,1,GRT188C71C475KE13D,81-GRT188C71C475KE13,https://componentsearchengine.com/part-view/GRT188C71C475KE13D/Murata%20Electronics,4.7 uF +/- 10 %; 16 VDC; X7S; 1608 mm; AEC-Q200; -55 - +125 C
+Y1,1,ABM8AIG-16.000MHz-12-2Z-T,815-ABM8AIG16122ZT,https://componentsearchengine.com/part-view/ABM8AIG-16.000MHZ-12-2Z-T/ABRACON,16 MHz; 12 pF; 20 PPM tolerance; 50 PPM frequency stability; 10 uW drive level; AEC-Q200; -40 - +125 C
+Y2,1,ABS07AIG-32.768KHZ-T,815-S07AIG-32.768T,https://componentsearchengine.com/part-view/ABS07AIG-32.768KHZ-T/ABRACON,32.768 kHz; 12.5 pF; 20 PPM tolerance; 100 nW drive level; AEC-Q200; -40 - +125 C
+C7; C8; C9; C10,2,GCM1885C2A200JA16D,81-GCM1885C2A200JA6D,https://componentsearchengine.com/part-view/GCM1885C2A200JA16D/Murata%20Electronics,20 pF +/- 5 %; 100 VDC; C0G (NP0); 1608 mm; AEC-Q200; -55 - +125 C
+S1; S2,2,PTS810SJM250SMTR LFS,611-PTS810SJM250SMTR,https://componentsearchengine.com/part-view/PTS810SJK250SMTR%20LFS/C%20%26%20K%20COMPONENTS,Tactile switch; Non-illuminated; SMD/SMT; Straight; Oval; OFF - (ON); 50 mA; 16 VDC; Height 2.5 mm
+R1,1,SG73S1JTTD1002F,660-SG73S1JTTD1002F,https://componentsearchengine.com/part-view/SG73S1JTTD1002F/KOA%20Speer,10 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
+D1,1,BAT54SQ-7-F,621-BAT54SQ-7-F,https://componentsearchengine.com/part-view/BAT54SQ-7-F/Diodes%20Incorporated,Schottky Diode; Dual; Forward Voltage 800 mV; Forward Current 200 mA; SOT-23-3; AEC-Q101; -65 - +150 C
 
