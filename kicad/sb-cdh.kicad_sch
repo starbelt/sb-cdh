@@ -1355,6 +1355,263 @@
 				)
 			)
 		)
+		(symbol "sb-cdh:BAT54W-HG3-18"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 12.7 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "BAT54W-HG3-18"
+				(at 12.7 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOD3716X135N"
+				(at 12.7 -93.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/BAT54W-HG3-18.pdf"
+				(at 12.7 -193.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky Diodes & Rectifiers 30V Zener SKY DIODE SOD-123"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.35"
+				(at 12.7 -393.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Vishay"
+				(at 12.7 -493.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "BAT54W-HG3-18"
+				(at 12.7 -593.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "78-BAT54W-HG3-18"
+				(at 12.7 -693.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/BAT54W-HG3-18?qs=BJlw7L4Cy79w8lzctLBe5g%3D%3D"
+				(at 12.7 -793.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 12.7 -893.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 12.7 -993.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "BAT54W-HG3-18_1_1"
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.604 -1.524) (xy 6.604 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 6.604 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 8.636 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.636 1.524) (xy 8.636 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 0) (xy 15.24 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 12.7 2.54) (xy 12.7 -2.54) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-cdh:CES-104-02-G-S"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2932,6 +3189,517 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:DX07S016JA1R1500"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -10.16 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "DX07S016JA1R1500"
+				(at -10.16 -13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "DX07S016JA1R1500:JAE_DX07S016JA1R1500"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MF" "JAE Electronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "3.31 mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Package" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/DX07S016JA1R1500/JAE+Electronics/view-part/?ref=eda"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "1"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/DX07S016JA1R1500/JAE+Electronics/view-part/?ref=snap"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MP" "DX07S016JA1R1500"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description_1" "\n                        \n                            USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole\n                        \n"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "JAE Industry Ltd."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "DX07S016JA1R1500_0_0"
+				(rectangle
+					(start -10.16 -12.7)
+					(end 10.16 10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S6"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -6775,327 +7543,12 @@
 				)
 			)
 		)
-		(symbol "sb-cdh:UJC-H-G-SMT-2-P6-TR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 26.67 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "UJC-H-G-SMT-2-P6-TR"
-				(at 26.67 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "UJCHGSMT2P6TR"
-				(at 26.67 -94.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.sameskydevices.com/product/resource/ujc-h-g-smt-2-p6-tr.pdf"
-				(at 26.67 -194.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Type C, Power Only, 30 Vac, 3 A, Horizontal, Gold plated 1u, Surface Mount,6 pin, USB Receptacle"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "3.36"
-				(at 26.67 -394.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "Same Sky"
-				(at 26.67 -494.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "UJC-H-G-SMT-2-P6-TR"
-				(at 26.67 -594.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "179-UJCHGSMT2P6TR"
-				(at 26.67 -694.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/UJC-H-G-SMT-2-P6-TR?qs=IKkN%2F947nfApFV8T6rOqww%3D%3D"
-				(at 26.67 -794.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Arrow Part Number" ""
-				(at 26.67 -894.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 26.67 -994.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "UJC-H-G-SMT-2-P6-TR_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 25.4 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "MH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "MH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "MH3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "MH4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -2.54 180)
-					(length 5.08)
-					(name "GND_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 0)
-					(length 5.08)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "VBUS_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -10.16 180)
-					(length 5.08)
-					(name "GND_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -5.08 180)
-					(length 5.08)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -7.62 180)
-					(length 5.08)
-					(name "VBUS_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 	)
 	(junction
-		(at 22.86 90.17)
+		(at 22.86 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0f367ddf-1655-4713-a2bb-d35826eda794")
+		(uuid "0c1db831-a2c9-4ed0-9a6a-696e1072a5b4")
 	)
 	(junction
 		(at 181.61 91.44)
@@ -7108,12 +7561,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1db6f4d4-8223-47a4-8495-aa3d84fbb4fa")
-	)
-	(junction
-		(at 22.86 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d93e61c-0070-4a14-b0d0-d11297f46d48")
 	)
 	(junction
 		(at 163.83 83.82)
@@ -7134,6 +7581,12 @@
 		(uuid "38f46725-c9ed-40a4-ab18-ae12a19f0c68")
 	)
 	(junction
+		(at 33.02 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47caf161-783f-4f8d-82c4-644f1db3999b")
+	)
+	(junction
 		(at 156.21 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7150,12 +7603,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c5d49ec-668b-4224-a6e2-32a123571460")
-	)
-	(junction
-		(at 22.86 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7fe4717b-e9a7-4fe0-aef6-9015bd6fef04")
 	)
 	(junction
 		(at 163.83 76.2)
@@ -7204,6 +7651,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd7bf3ef-b0b3-48f0-b7c9-7106a425c9bd")
+	)
+	(no_connect
+		(at 53.34 91.44)
+		(uuid "86833150-2dbd-4f69-a8c1-fb3b7800a70a")
+	)
+	(no_connect
+		(at 53.34 99.06)
+		(uuid "d7d24d02-6410-482b-8c40-2ae910001cb7")
 	)
 	(wire
 		(pts
@@ -7257,6 +7712,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 96.52) (xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08de8fd8-3441-419c-9507-328ae15a25dc")
+	)
+	(wire
+		(pts
 			(xy 53.34 151.13) (xy 53.34 161.29)
 		)
 		(stroke
@@ -7277,6 +7742,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 64.77) (xy 33.02 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c1aa33-7e80-4511-9ef9-e97a75769ef8")
+	)
+	(wire
+		(pts
 			(xy 217.17 88.9) (xy 217.17 91.44)
 		)
 		(stroke
@@ -7284,6 +7759,16 @@
 			(type default)
 		)
 		(uuid "1c58b4ae-ab31-41aa-ae0b-755cf770b93d")
+	)
+	(wire
+		(pts
+			(xy 71.12 93.98) (xy 71.12 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eadb9c5-f4c7-4eff-8b65-bc68eb5b0ee2")
 	)
 	(wire
 		(pts
@@ -7324,6 +7809,16 @@
 			(type default)
 		)
 		(uuid "324e7dd7-41f2-4c35-8fc4-037e403d024d")
+	)
+	(wire
+		(pts
+			(xy 38.1 59.69) (xy 38.1 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37cb1867-e2eb-466b-b2d1-5bdafa0e1f57")
 	)
 	(wire
 		(pts
@@ -7374,6 +7869,26 @@
 			(type default)
 		)
 		(uuid "49318e08-4079-4897-8c07-3fb8ba4ea6ba")
+	)
+	(wire
+		(pts
+			(xy 68.58 99.06) (xy 76.2 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aa71249-b74e-4b54-ba96-f5a4d2de4a30")
+	)
+	(wire
+		(pts
+			(xy 71.12 101.6) (xy 73.66 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4beb09bd-07bc-4a78-82cd-7bd9e61f2a96")
 	)
 	(wire
 		(pts
@@ -7434,16 +7949,6 @@
 			(type default)
 		)
 		(uuid "5a2baefe-6fff-46df-80c9-ec3871eb5ee0")
-	)
-	(wire
-		(pts
-			(xy 17.78 90.17) (xy 22.86 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62c2553a-ff1d-4232-855d-07467ea8ae87")
 	)
 	(wire
 		(pts
@@ -7537,6 +8042,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 54.61) (xy 33.02 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89746297-2b09-41d2-9b39-169cbe0fbd3d")
+	)
+	(wire
+		(pts
 			(xy 24.13 191.77) (xy 24.13 194.31)
 		)
 		(stroke
@@ -7567,13 +8082,23 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 92.71) (xy 22.86 95.25)
+			(xy 87.63 116.84) (xy 78.74 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8f490d3b-0331-46cb-9710-7821499e579c")
+		(uuid "8fe969b9-2810-495e-8e2b-2a5014abbcff")
+	)
+	(wire
+		(pts
+			(xy 22.86 86.36) (xy 22.86 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ccb1a1-8904-4881-a346-dff1e941e5d6")
 	)
 	(wire
 		(pts
@@ -7597,13 +8122,23 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 95.25) (xy 22.86 97.79)
+			(xy 53.34 96.52) (xy 68.58 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a224cf2-ad86-4389-ab29-40987b37ee18")
+		(uuid "9a21c9c6-5983-4d3b-8497-6a4d3e32f0c6")
+	)
+	(wire
+		(pts
+			(xy 53.34 93.98) (xy 71.12 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cd6c882-5f3f-4e9c-9997-7e1aafda08ea")
 	)
 	(wire
 		(pts
@@ -7614,6 +8149,16 @@
 			(type default)
 		)
 		(uuid "a1de8555-7b96-4817-8cb0-29118ba28a83")
+	)
+	(wire
+		(pts
+			(xy 22.86 101.6) (xy 22.86 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2496931-f24d-4671-9603-230183f8dd6a")
 	)
 	(wire
 		(pts
@@ -7657,6 +8202,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 119.38) (xy 87.63 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abfc9e29-8192-4fb2-b2ce-c6a11c6e2c37")
+	)
+	(wire
+		(pts
 			(xy 58.42 148.59) (xy 60.96 148.59)
 		)
 		(stroke
@@ -7687,6 +8242,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 88.9) (xy 73.66 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd81e0d0-980b-4d4d-98f3-599dc11e637e")
+	)
+	(wire
+		(pts
 			(xy 163.83 106.68) (xy 171.45 106.68)
 		)
 		(stroke
@@ -7707,13 +8272,13 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 90.17) (xy 22.86 92.71)
+			(xy 76.2 99.06) (xy 76.2 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7bd0065-7899-4f60-94ae-b11f7d0784e3")
+		(uuid "c3d54199-3256-41dc-b5c9-e1360a9b85de")
 	)
 	(wire
 		(pts
@@ -7747,6 +8312,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 54.61) (xy 33.02 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbecc712-63f0-4a3e-b84c-627638f6fedf")
+	)
+	(wire
+		(pts
 			(xy 168.91 109.22) (xy 168.91 113.03)
 		)
 		(stroke
@@ -7754,6 +8329,16 @@
 			(type default)
 		)
 		(uuid "e36e6aab-c44d-4315-ba4d-4815adcdbef4")
+	)
+	(wire
+		(pts
+			(xy 68.58 96.52) (xy 68.58 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e45307a3-21d6-48a9-a7f7-1f9e98b92928")
 	)
 	(wire
 		(pts
@@ -7797,6 +8382,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 57.15) (xy 38.1 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec5bd0eb-40bf-435e-be84-e15de12929e3")
+	)
+	(wire
+		(pts
 			(xy 186.69 120.65) (xy 194.31 120.65)
 		)
 		(stroke
@@ -7814,6 +8409,16 @@
 			(type default)
 		)
 		(uuid "ed76fbdb-c879-4f93-8f5d-06677b5d40a0")
+	)
+	(wire
+		(pts
+			(xy 78.74 116.84) (xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed995477-f77a-4c07-9d3a-ab206af81222")
 	)
 	(wire
 		(pts
@@ -7854,6 +8459,16 @@
 			(type default)
 		)
 		(uuid "fb8c9d87-9811-4c70-8b57-abdb18b8e421")
+	)
+	(wire
+		(pts
+			(xy 33.02 64.77) (xy 38.1 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbbabcbe-b9ed-4adc-9b0a-196a283be546")
 	)
 	(wire
 		(pts
@@ -7924,6 +8539,26 @@
 			(justify left bottom)
 		)
 		(uuid "05ca7d99-0e68-4beb-9f33-3de3c8c2020a")
+	)
+	(label "3V3"
+		(at 87.63 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d6b450f-db43-4953-84f7-5831df5c229a")
+	)
+	(label "3V3"
+		(at 78.74 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40e61c88-ce1f-4b2c-89a6-2ccf0ecf6005")
 	)
 	(label "3V3"
 		(at 95.25 40.64 0)
@@ -8218,17 +8853,83 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:SG73P1JTTD5101F")
-		(at 33.02 129.54 0)
+		(lib_id "power:GND")
+		(at 73.66 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "07704b8e-b6a0-4d41-8db9-80d8bd4c8360")
+		(property "Reference" "#PWR024"
+			(at 73.66 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "127dff09-a416-4a56-afd1-f588d8dc8933")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SG73P1JTTD5101F")
+		(at 53.34 101.6 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(uuid "08220b9e-3990-4899-b142-117c850a2b37")
 		(property "Reference" "R8"
-			(at 41.91 123.19 0)
+			(at 62.23 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8236,7 +8937,7 @@
 			)
 		)
 		(property "Value" "SG73P1JTTD5101F"
-			(at 41.91 125.73 0)
+			(at 62.23 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8244,7 +8945,7 @@
 			)
 		)
 		(property "Footprint" "RESC1608X55N"
-			(at 46.99 225.73 0)
+			(at 67.31 5.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8254,7 +8955,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73P.pdf"
-			(at 46.99 325.73 0)
+			(at 67.31 -94.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8264,7 +8965,7 @@
 			)
 		)
 		(property "Description" "5.1 kOhms +/-1% 0.333W, 1/3W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200, Pulse Withstanding Thick Film"
-			(at 33.02 129.54 0)
+			(at 53.34 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8273,7 +8974,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 46.99 525.73 0)
+			(at 67.31 -294.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8283,7 +8984,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "KOA Speer"
-			(at 46.99 625.73 0)
+			(at 67.31 -394.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8293,7 +8994,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SG73P1JTTD5101F"
-			(at 46.99 725.73 0)
+			(at 67.31 -494.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8303,7 +9004,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 46.99 825.73 0)
+			(at 67.31 -594.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8313,7 +9014,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 46.99 925.73 0)
+			(at 67.31 -694.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8323,7 +9024,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 46.99 1025.73 0)
+			(at 67.31 -794.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8333,7 +9034,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 46.99 1125.73 0)
+			(at 67.31 -894.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8359,7 +9060,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 17.78 90.17 0)
+		(at 22.86 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8368,7 +9069,7 @@
 		(fields_autoplaced yes)
 		(uuid "0adb948f-10b0-46a0-b3c3-c4043865a9ee")
 		(property "Reference" "#PWR021"
-			(at 17.78 96.52 0)
+			(at 22.86 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8377,7 +9078,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 17.78 95.25 0)
+			(at 22.86 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8385,7 +9086,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 17.78 90.17 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8394,7 +9095,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 90.17 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8403,7 +9104,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 17.78 90.17 0)
+			(at 22.86 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8918,7 +9619,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:TLV73333PQDBVRQ1")
-		(at 48.26 69.85 0)
+		(at 38.1 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8927,7 +9628,7 @@
 		(fields_autoplaced yes)
 		(uuid "2404775d-3771-4d65-bd0e-ecea0f0da77a")
 		(property "Reference" "IC3"
-			(at 60.96 62.23 0)
+			(at 50.8 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8935,7 +9636,7 @@
 			)
 		)
 		(property "Value" "TLV73333PQDBVRQ1"
-			(at 60.96 64.77 0)
+			(at 50.8 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8943,7 +9644,7 @@
 			)
 		)
 		(property "Footprint" "SOT95P280X145-5N"
-			(at 69.85 164.77 0)
+			(at 59.69 149.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8953,7 +9654,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/TLV733P-Q1"
-			(at 69.85 264.77 0)
+			(at 59.69 249.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8963,7 +9664,7 @@
 			)
 		)
 		(property "Description" "Automotive capacitor-free 300-mA LDO regulator with foldback current limit for portable devices"
-			(at 48.26 69.85 0)
+			(at 38.1 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8972,7 +9673,7 @@
 			)
 		)
 		(property "Height" "1.45"
-			(at 69.85 464.77 0)
+			(at 59.69 449.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8982,7 +9683,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 69.85 564.77 0)
+			(at 59.69 549.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8992,7 +9693,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TLV73333PQDBVRQ1"
-			(at 69.85 664.77 0)
+			(at 59.69 649.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9002,7 +9703,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TLV73333PQDBVRQ1"
-			(at 69.85 764.77 0)
+			(at 59.69 749.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9012,7 +9713,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TLV73333PQDBVRQ1?qs=9r4v7xj2LnnYANXVL3PB4Q%3D%3D"
-			(at 69.85 864.77 0)
+			(at 59.69 849.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9022,7 +9723,7 @@
 			)
 		)
 		(property "Arrow Part Number" "TLV73333PQDBVRQ1"
-			(at 69.85 964.77 0)
+			(at 59.69 949.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9032,7 +9733,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tlv73333pqdbvrq1/texas-instruments?region=nac"
-			(at 69.85 1064.77 0)
+			(at 59.69 1049.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9776,170 +10477,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:UJC-H-G-SMT-2-P6-TR")
-		(at 22.86 90.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38234f66-d18b-4fba-9984-0a9275ee1aec")
-		(property "Reference" "J2"
-			(at 38.1 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "UJC-H-G-SMT-2-P6-TR"
-			(at 38.1 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "UJCHGSMT2P6TR"
-			(at 49.53 185.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.sameskydevices.com/product/resource/ujc-h-g-smt-2-p6-tr.pdf"
-			(at 49.53 285.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Type C, Power Only, 30 Vac, 3 A, Horizontal, Gold plated 1u, Surface Mount,6 pin, USB Receptacle"
-			(at 22.86 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "3.36"
-			(at 49.53 485.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Same Sky"
-			(at 49.53 585.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "UJC-H-G-SMT-2-P6-TR"
-			(at 49.53 685.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "179-UJCHGSMT2P6TR"
-			(at 49.53 785.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/UJC-H-G-SMT-2-P6-TR?qs=IKkN%2F947nfApFV8T6rOqww%3D%3D"
-			(at 49.53 885.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 49.53 985.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 49.53 1085.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "B9"
-			(uuid "41ae5522-0377-433e-bff1-181dbe4d47dd")
-		)
-		(pin "B12"
-			(uuid "71e3d587-e2ba-4878-9651-27e039219186")
-		)
-		(pin "4"
-			(uuid "7828864e-e30c-4395-bb90-5fdb66831993")
-		)
-		(pin "A9"
-			(uuid "c2c9bf0b-71fb-47ef-96f9-410f128c1183")
-		)
-		(pin "A5"
-			(uuid "e2950484-f74b-454d-b689-b7b17974fd54")
-		)
-		(pin "A12"
-			(uuid "1821befc-e987-4771-8818-7262cb6e3653")
-		)
-		(pin "3"
-			(uuid "1bcaab71-e16d-4034-a678-c2caf54e666f")
-		)
-		(pin "2"
-			(uuid "2b3354d9-a43e-4512-9ed2-667bf3816159")
-		)
-		(pin "B5"
-			(uuid "79ebbf3e-ab50-4ac7-95cb-025852785ab9")
-		)
-		(pin "1"
-			(uuid "49916796-30ef-4cbe-b6c9-a2706c445615")
-		)
-		(instances
-			(project ""
-				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 186.69 133.35 0)
 		(unit 1)
@@ -10329,6 +10866,146 @@
 		)
 	)
 	(symbol
+		(lib_id "sb-cdh:BAT54W-HG3-18")
+		(at 81.28 57.15 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4adcc86e-ebdd-4b9e-ae1a-90a16c181b4f")
+		(property "Reference" "D2"
+			(at 71.12 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54W-HG3-18"
+			(at 71.12 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SOD3716X135N"
+			(at 68.58 -36.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/BAT54W-HG3-18.pdf"
+			(at 68.58 -136.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky Diodes & Rectifiers 30V Zener SKY DIODE SOD-123"
+			(at 81.28 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.35"
+			(at 68.58 -336.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Vishay"
+			(at 68.58 -436.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "BAT54W-HG3-18"
+			(at 68.58 -536.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "78-BAT54W-HG3-18"
+			(at 68.58 -636.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/BAT54W-HG3-18?qs=BJlw7L4Cy79w8lzctLBe5g%3D%3D"
+			(at 68.58 -736.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 68.58 -836.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 68.58 -936.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8737f2df-2764-440a-a319-2543ce2bdf1b")
+		)
+		(pin "2"
+			(uuid "32bd2ce7-4f54-4550-a299-aa0946a1ff69")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 208.28 102.87 0)
 		(unit 1)
@@ -10602,7 +11279,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:SG73P1JTTD5101F")
-		(at 33.02 119.38 0)
+		(at 53.34 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10611,7 +11288,7 @@
 		(fields_autoplaced yes)
 		(uuid "5186a710-7ffa-482d-92f8-8c823d408bd3")
 		(property "Reference" "R7"
-			(at 41.91 113.03 0)
+			(at 62.23 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10619,7 +11296,7 @@
 			)
 		)
 		(property "Value" "SG73P1JTTD5101F"
-			(at 41.91 115.57 0)
+			(at 62.23 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10627,7 +11304,7 @@
 			)
 		)
 		(property "Footprint" "RESC1608X55N"
-			(at 46.99 215.57 0)
+			(at 67.31 185.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10637,7 +11314,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73P.pdf"
-			(at 46.99 315.57 0)
+			(at 67.31 285.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10647,7 +11324,7 @@
 			)
 		)
 		(property "Description" "5.1 kOhms +/-1% 0.333W, 1/3W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200, Pulse Withstanding Thick Film"
-			(at 33.02 119.38 0)
+			(at 53.34 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10656,7 +11333,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 46.99 515.57 0)
+			(at 67.31 485.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10666,7 +11343,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "KOA Speer"
-			(at 46.99 615.57 0)
+			(at 67.31 585.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10676,7 +11353,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SG73P1JTTD5101F"
-			(at 46.99 715.57 0)
+			(at 67.31 685.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10686,7 +11363,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 46.99 815.57 0)
+			(at 67.31 785.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10696,7 +11373,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 46.99 915.57 0)
+			(at 67.31 885.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10706,7 +11383,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 46.99 1015.57 0)
+			(at 67.31 985.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10716,7 +11393,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 46.99 1115.57 0)
+			(at 67.31 1085.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10735,6 +11412,72 @@
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 57.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58e74ba3-fab1-4e81-a4cf-999528bcac01")
+		(property "Reference" "#PWR025"
+			(at 35.56 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae2b1788-6990-4cf2-9442-69ece9f4ab95")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -11153,6 +11896,243 @@
 			(project "sb-cdh"
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:DX07S016JA1R1500")
+		(at 38.1 93.98 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "671864c0-5525-48cd-b519-948350457ae5")
+		(property "Reference" "J2"
+			(at 38.1 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DX07S016JA1R1500"
+			(at 38.1 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DX07S016JA1R1500:JAE_DX07S016JA1R1500"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" "JAE Electronics"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "3.31 mm"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Package" "None"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Price" "None"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/DX07S016JA1R1500/JAE+Electronics/view-part/?ref=eda"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" "1"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DX07S016JA1R1500/JAE+Electronics/view-part/?ref=snap"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MP" "DX07S016JA1R1500"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description_1" "\n                        \n                            USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole\n                        \n"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "JAE Industry Ltd."
+			(at 38.1 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "S4"
+			(uuid "9f3314e7-d922-483f-bb05-5f1aff7ea11e")
+		)
+		(pin "8"
+			(uuid "af1122df-2d3b-40c5-91d5-11f9b068f3ed")
+		)
+		(pin "S3"
+			(uuid "80a52b9d-904c-4a0c-8f06-50f2db5daf87")
+		)
+		(pin "9"
+			(uuid "6bb8a897-2762-40ab-8ee8-712fa2e3e728")
+		)
+		(pin "5"
+			(uuid "d3bda07d-c59f-4e0c-a4b8-60268cdc1761")
+		)
+		(pin "6"
+			(uuid "33ceec2a-be45-4f94-be7c-4f1d85322210")
+		)
+		(pin "2"
+			(uuid "c66d4e69-1167-4645-9bf8-bc524f17b985")
+		)
+		(pin "11"
+			(uuid "c7c0942b-b0f1-4d32-a919-c745c2f3b89d")
+		)
+		(pin "S2"
+			(uuid "95c6e296-4184-4701-9375-b43a2da685a9")
+		)
+		(pin "S1"
+			(uuid "a2fa53d5-eda2-4891-8086-97fe73cbfdf1")
+		)
+		(pin "12"
+			(uuid "d541f6f5-ebe1-41fb-9a72-a9d031574079")
+		)
+		(pin "10"
+			(uuid "924afd07-adc7-45b1-8df7-5465e451f542")
+		)
+		(pin "S6"
+			(uuid "ae7208cd-5a94-47ca-8303-b7e7b5e793aa")
+		)
+		(pin "7"
+			(uuid "f33e3251-c9ad-4f05-ad40-999a2e5d5be9")
+		)
+		(pin "1"
+			(uuid "d6240f39-9ed0-4c57-a6b7-e53eaa92dab4")
+		)
+		(pin "3"
+			(uuid "425567c6-3880-4f8d-8718-54dc367888e5")
+		)
+		(pin "S5"
+			(uuid "707258a6-ffb6-4f50-b23d-432a8a19e4e8")
+		)
+		(pin "4"
+			(uuid "deed0108-35db-4851-9705-d5c82bd8b8f9")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -13925,6 +14905,72 @@
 			(project "sb-cdh"
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b91b22c9-5059-4f6f-8aaa-2c55f4359a01")
+		(property "Reference" "#PWR023"
+			(at 73.66 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c0ba3c6-013c-4afa-ba46-18551abb9c66")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
