@@ -15,7 +15,7 @@ R3; R4,1,SG73S1JTTD1002F,660-SG73S1JTTD1002F,https://componentsearchengine.com/p
 R5; R6,2,SG73S1JTTD1001F,660-SG73S1JTTD1001F,https://componentsearchengine.com/part-view/SG73S1JTTD1001F/KOA%20Speer,1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
 LED1; LED2,2,SML-D12P8WT86C,755-SML-D12P8WT86C,https://componentsearchengine.com/part-view/SML-D12P8WT86C/ROHM%20Semiconductor,Green LED (560 nm); If 20 mA; Vf 2.2 V; AEC-Q101; -40 - +100 C
 J1,CLP-109-02-L-D-P-TR,200-CLP10902LDPTR,https://componentsearchengine.com/part-view/CLP-109-02-L-D-P-TR/SAMTEC,18 position; 2 row; 1.27 mm pitch; female straight surface mount header
-J2,UJC-H-G-SMT-2-P6-TR,179-UJCHGSMT2P6TR,https://componentsearchengine.com/part-view/UJC-H-G-SMT-2-P6-TR/Same%20Sky,USB C
+J2,UJ20-C-H-G-SMT-2-P16-TR,179-UJ20CHGSMT2P16TR,https://componentsearchengine.com/model-request/UJ20-C-H-G-SMT-2-P16-TR/Same%20Sky,USB C
 R7; R8,SG73P1JTTD5101F,660-SG73P1JTTD5101F,https://componentsearchengine.com/model-request/SG73P1JTTD5101F/KOA%20Speer,5.1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
 IC3,TLV73333PQDBVRQ1,595-TLV73333PQDBVRQ1,https://componentsearchengine.com/part-view/TLV73333PQDBVRQ1/Texas%20Instruments,LDO 5 V to 3.3 V
 J3; J4,2,CES-116-02-G-S,200-CES11602GS,https://componentsearchengine.com/part-view/CES-116-02-G-S/SAMTEC,Long female headers; 16 pin
