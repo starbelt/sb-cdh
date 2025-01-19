@@ -5,6 +5,203 @@
 	(uuid "c966acfe-220f-43d0-8cfe-96d860fbaac6")
 	(paper "USLetter")
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-cdh:0603YC104K4T2A"
 			(pin_names hide)
 			(exclude_from_sim no)
@@ -198,6 +395,238 @@
 					(at 12.7 0 180)
 					(length 5.08)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:597D158X9004R2T"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 8.89 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "597D158X9004R2T"
+				(at 8.89 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "CAPPC5660X400N"
+				(at 8.89 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/doc?40047"
+				(at 8.89 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solid Tantalum Chip Capacitors TANTAMOUNT(TM), Ultra-Low ESR, Conformal Coated, Maximum CV"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "4"
+				(at 8.89 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Vishay"
+				(at 8.89 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "597D158X9004R2T"
+				(at 8.89 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "71-597D158X9004R2T"
+				(at 8.89 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Sprague/597D158X9004R2T?qs=wyabT2F2BaPMz6s8HJXVRg%3D%3D"
+				(at 8.89 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "597D158X9004R2T"
+				(at 8.89 -896.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/597d158x9004r2t/vishay"
+				(at 8.89 -996.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "597D158X9004R2T_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.064 1.778) (xy 4.064 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 1.27) (xy 3.556 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -2.54) (xy 6.858 -2.54) (xy 6.858 2.54) (xy 7.62 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 5.08 2.54)
+					(end 5.842 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -830,6 +1259,1589 @@
 				)
 			)
 		)
+		(symbol "sb-cdh:CES-104-02-G-S"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 16.51 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "CES-104-02-G-S"
+				(at 16.51 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "CES-104-XX-Y-S"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "4 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" ""
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "SAMTEC"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CES-104-02-G-S"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "200-CES10402GS"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-CES10402GS"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "CES-104-02-G-S"
+				(at 16.51 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ces-104-02-g-s/samtec"
+				(at 16.51 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "CES-104-02-G-S_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:CES-116-02-G-S"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 16.51 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "CES-116-02-G-S"
+				(at 16.51 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "CES-116-XX-Y-S"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "16 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" ""
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "SAMTEC"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CES-116-02-G-S"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "200-CES11602GS"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CES-116-02-G-S?qs=0lQeLiL1qyaUwk%252BbRriGZA%3D%3D"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 16.51 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 16.51 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "CES-116-02-G-S_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 15.24 -40.64)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 0)
+					(length 5.08)
+					(name "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -35.56 0)
+					(length 5.08)
+					(name "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -38.1 0)
+					(length 5.08)
+					(name "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:CLP-109-02-L-D-P-TR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 19.05 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "CLP-109-02-L-D-P-TR"
+				(at 19.05 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "CLP-109-02-XXX-D-P-TR"
+				(at 19.05 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://suddendocs.samtec.com/prints/erm8-xxx-xx.x-xxx-dv-xxxx-xx-mkt.pdf"
+				(at 19.05 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "18 Position Connector Header, Center Strip Contacts Surface Mount"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" ""
+				(at 19.05 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "SAMTEC"
+				(at 19.05 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CLP-109-02-L-D-P-TR"
+				(at 19.05 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "200-CLP10902LDPTR"
+				(at 19.05 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CLP-109-02-L-D-P-TR?qs=0lQeLiL1qya8Lab9F20wnQ%3D%3D"
+				(at 19.05 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "CLP-109-02-L-D-P-TR"
+				(at 19.05 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/clp-109-02-l-d-p-tr/samtec?region=nac"
+				(at 19.05 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "CLP-109-02-L-D-P-TR_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 17.78 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -10.16 180)
+					(length 5.08)
+					(name "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 0 180)
+					(length 5.08)
+					(name "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -20.32 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -17.78 180)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -15.24 180)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -12.7 180)
+					(length 5.08)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:CRCW0603100RFKEAHP"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "CRCW0603100RFKEAHP"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "RESC1608X50N"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.farnell.com/datasheets/1885357.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "CRCW Power Resistor 0603 0.25W 100R 1% Vishay CRCW Series Thick Film Power Resistor 0603 Case 100 +/-1% 0.1W +/-100ppm/K"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.5"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Vishay"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CRCW0603100RFKEAHP"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "71-CRCW0603100RFKEAH"
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/CRCW0603100RFKEAHP?qs=k2%2FDWSARqgFge2%2F4aMqsYg%3D%3D"
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "CRCW0603100RFKEAHP"
+				(at 13.97 -896.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/crcw0603100rfkeahp/vishay?utm_currency=USD&region=nac"
+				(at 13.97 -996.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "CRCW0603100RFKEAHP_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:DMG2305UXQ-7"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 11.43 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "DMG2305UXQ-7"
+				(at 11.43 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOT96P240X110-3N"
+				(at 11.43 -98.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com//assets/Datasheets/DMG2305UXQ.pdf"
+				(at 11.43 -198.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "MOSFET MOSFET BVDSS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.1"
+				(at 11.43 -398.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Diodes Incorporated"
+				(at 11.43 -498.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "DMG2305UXQ-7"
+				(at 11.43 -598.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "621-DMG2305UXQ-7"
+				(at 11.43 -698.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2305UXQ-7?qs=60RJRzIpcl%2FUiAojHt1c9w%3D%3D"
+				(at 11.43 -798.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "DMG2305UXQ-7"
+				(at 11.43 -898.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dmg2305uxq-7/diodes-incorporated?utm_currency=USD&region=europe"
+				(at 11.43 -998.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "DMG2305UXQ-7_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 -0.508) (xy 5.842 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 2.032) (xy 5.842 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 5.588) (xy 5.842 4.572)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 5.842 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 5.842 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 6.604 3.048) (xy 6.604 2.032) (xy 7.62 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 6.35 2.54)
+					(radius 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-cdh:GCM1885C2A200JA16D"
 			(pin_names hide)
 			(exclude_from_sim no)
@@ -1248,6 +3260,285 @@
 				)
 			)
 		)
+		(symbol "sb-cdh:IS25LP128F-JBLA3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at 52.07 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "IS25LP128F-JBLA3"
+				(at 52.07 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOIC127P790X216-8N"
+				(at 52.07 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+				(at 52.07 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "NOR Flash 128M 2.3-3.6V 166Mhz Serial NOR Flash"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "2.16"
+				(at 52.07 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Integrated Silicon Solution Inc."
+				(at 52.07 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "IS25LP128F-JBLA3"
+				(at 52.07 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "870-IS25LP128F-JBLA3"
+				(at 52.07 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ISSI/IS25LP128F-JBLA3?qs=f9yNj16SXrJUIEEJAN4gHA%3D%3D"
+				(at 52.07 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "IS25LP128F-JBLA3"
+				(at 52.07 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/is25lp128f-jbla3/integrated-silicon-solution-inc?region=nac"
+				(at 52.07 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "IS25LP128F-JBLA3_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 50.8 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "CE#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "SO(IO1)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "WP#(IO2)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 55.88 -7.62 180)
+					(length 5.08)
+					(name "SI(IO0)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 55.88 -5.08 180)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 55.88 -2.54 180)
+					(length 5.08)
+					(name "HOLD#_OR__RESET#(IO3)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 55.88 0 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-cdh:PTS810SJK250SMTR_LFS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1455,6 +3746,350 @@
 				)
 			)
 		)
+		(symbol "sb-cdh:SG73P1JTTD5101F"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "SG73P1JTTD5101F"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "RESC1608X55N"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73P.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "5.1 kOhms +/-1% 0.333W, 1/3W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200, Pulse Withstanding Thick Film"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.55"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "KOA Speer"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "SG73P1JTTD5101F"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 13.97 -896.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 13.97 -996.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "SG73P1JTTD5101F_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:SG73S1JTTD1001F"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "SG73S1JTTD1001F"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "RESC1608X55N"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Thick Film Resistors - SMD 0.33W 1Kohm 1% AEC-Q200"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.55"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "KOA Speer"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "SG73S1JTTD1001F"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 13.97 -896.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 13.97 -996.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "SG73S1JTTD1001F_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-cdh:SG73S1JTTD1002F"
 			(pin_names hide)
 			(exclude_from_sim no)
@@ -1611,6 +4246,263 @@
 					(at 17.78 0 180)
 					(length 5.08)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:SML-D12P8WT86C"
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LED"
+				(at 12.7 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "SML-D12P8WT86C"
+				(at 12.7 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LEDM1620X150N"
+				(at 12.7 -93.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-39/8731.pdf"
+				(at 12.7 -193.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Description" "ROHM - SML-D12P8WT86C - LED, AEC-Q101, GREEN, 6.3MCD, SMD, 0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.5"
+				(at 12.7 -393.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "ROHM Semiconductor"
+				(at 12.7 -493.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "SML-D12P8WT86C"
+				(at 12.7 -593.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "755-SML-D12P8WT86C"
+				(at 12.7 -693.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/SML-D12P8WT86C?qs=HXFqYaX1Q2wFepzn1zWRrg%3D%3D"
+				(at 12.7 -793.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 12.7 -893.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 12.7 -993.65 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(symbol "SML-D12P8WT86C_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 2.54) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 2.54) (xy 6.35 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 12.7 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 10.16 2.54) (xy 10.16 -2.54) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.334 4.318) (xy 4.572 3.556) (xy 3.81 5.08) (xy 5.334 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.874 4.318) (xy 7.112 3.556) (xy 6.35 5.08) (xy 7.874 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3562,10 +6454,550 @@
 				)
 			)
 		)
+		(symbol "sb-cdh:TLV73333PQDBVRQ1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at 21.59 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "TLV73333PQDBVRQ1"
+				(at 21.59 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOT95P280X145-5N"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/TLV733P-Q1"
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Automotive capacitor-free 300-mA LDO regulator with foldback current limit for portable devices"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.45"
+				(at 21.59 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Texas Instruments"
+				(at 21.59 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "TLV73333PQDBVRQ1"
+				(at 21.59 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "595-TLV73333PQDBVRQ1"
+				(at 21.59 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TLV73333PQDBVRQ1?qs=9r4v7xj2LnnYANXVL3PB4Q%3D%3D"
+				(at 21.59 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" "TLV73333PQDBVRQ1"
+				(at 21.59 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tlv73333pqdbvrq1/texas-instruments?region=nac"
+				(at 21.59 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "TLV73333PQDBVRQ1_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "sb-cdh:UJC-H-G-SMT-2-P6-TR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 26.67 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "UJC-H-G-SMT-2-P6-TR"
+				(at 26.67 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "UJCHGSMT2P6TR"
+				(at 26.67 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.sameskydevices.com/product/resource/ujc-h-g-smt-2-p6-tr.pdf"
+				(at 26.67 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type C, Power Only, 30 Vac, 3 A, Horizontal, Gold plated 1u, Surface Mount,6 pin, USB Receptacle"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "3.36"
+				(at 26.67 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Same Sky"
+				(at 26.67 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "UJC-H-G-SMT-2-P6-TR"
+				(at 26.67 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "179-UJCHGSMT2P6TR"
+				(at 26.67 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/UJC-H-G-SMT-2-P6-TR?qs=IKkN%2F947nfApFV8T6rOqww%3D%3D"
+				(at 26.67 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 26.67 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 26.67 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "UJC-H-G-SMT-2-P6-TR_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 25.4 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "MH3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "MH4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -2.54 180)
+					(length 5.08)
+					(name "GND_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 0 180)
+					(length 5.08)
+					(name "VBUS_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -10.16 180)
+					(length 5.08)
+					(name "GND_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -5.08 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -7.62 180)
+					(length 5.08)
+					(name "VBUS_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "sb-cdh:PTS810SJK250SMTR_LFS")
-		(at 86.36 179.07 0)
+		(at 114.3 180.34 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3574,7 +7006,7 @@
 		(fields_autoplaced yes)
 		(uuid "02328cb1-f9f9-4e8d-9c72-0135a931ad0f")
 		(property "Reference" "S2"
-			(at 101.6 171.45 0)
+			(at 129.54 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3582,7 +7014,7 @@
 			)
 		)
 		(property "Value" "PTS810SJK250SMTR_LFS"
-			(at 101.6 173.99 0)
+			(at 129.54 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3590,7 +7022,7 @@
 			)
 		)
 		(property "Footprint" "PTS810SJK250SMTRLFS"
-			(at 113.03 273.99 0)
+			(at 140.97 275.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3600,7 +7032,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
-			(at 113.03 373.99 0)
+			(at 140.97 375.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3610,7 +7042,7 @@
 			)
 		)
 		(property "Description" "TACTILE SWITCH, SPST, 0.05A, 16VDC, SMD"
-			(at 86.36 179.07 0)
+			(at 114.3 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3619,7 +7051,7 @@
 			)
 		)
 		(property "Height" "2.7"
-			(at 113.03 573.99 0)
+			(at 140.97 575.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3629,7 +7061,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "C & K COMPONENTS"
-			(at 113.03 673.99 0)
+			(at 140.97 675.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3639,7 +7071,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "PTS810SJK250SMTR LFS"
-			(at 113.03 773.99 0)
+			(at 140.97 775.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3649,7 +7081,7 @@
 			)
 		)
 		(property "Mouser Part Number" "611-PTS810SJK250SMTR"
-			(at 113.03 873.99 0)
+			(at 140.97 875.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3659,7 +7091,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CK/PTS810SJK250SMTR-LFS?qs=Imq1NPwxi77Ow0tzRIznfA%3D%3D"
-			(at 113.03 973.99 0)
+			(at 140.97 975.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3669,7 +7101,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 113.03 1073.99 0)
+			(at 140.97 1075.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3679,7 +7111,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 113.03 1173.99 0)
+			(at 140.97 1175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3710,43 +7142,33 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:PTS810SJK250SMTR_LFS")
-		(at 149.86 76.2 0)
+		(lib_id "sb-cdh:SG73P1JTTD5101F")
+		(at 33.02 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0b5e4100-6adc-4145-b404-d4235109443b")
-		(property "Reference" "S1"
-			(at 165.1 68.58 0)
+		(uuid "08220b9e-3990-4899-b142-117c850a2b37")
+		(property "Reference" "R8"
+			(at 41.91 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "PTS810SJK250SMTR_LFS"
-			(at 165.1 71.12 0)
+		(property "Value" "SG73P1JTTD5101F"
+			(at 41.91 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "PTS810SJK250SMTRLFS"
-			(at 176.53 171.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
-			(at 176.53 271.12 0)
+		(property "Footprint" "RESC1608X55N"
+			(at 46.99 225.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3755,17 +7177,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "TACTILE SWITCH, SPST, 0.05A, 16VDC, SMD"
-			(at 149.86 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "2.7"
-			(at 176.53 471.12 0)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73P.pdf"
+			(at 46.99 325.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3774,8 +7187,17 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "C & K COMPONENTS"
-			(at 176.53 571.12 0)
+		(property "Description" "5.1 kOhms +/-1% 0.333W, 1/3W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200, Pulse Withstanding Thick Film"
+			(at 33.02 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 46.99 525.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3784,8 +7206,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "PTS810SJK250SMTR LFS"
-			(at 176.53 671.12 0)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 46.99 625.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3794,8 +7216,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "611-PTS810SJK250SMTR"
-			(at 176.53 771.12 0)
+		(property "Manufacturer_Part_Number" "SG73P1JTTD5101F"
+			(at 46.99 725.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3804,8 +7226,18 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CK/PTS810SJK250SMTR-LFS?qs=Imq1NPwxi77Ow0tzRIznfA%3D%3D"
-			(at 176.53 871.12 0)
+		(property "Mouser Part Number" ""
+			(at 46.99 825.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 46.99 925.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3815,7 +7247,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 176.53 971.12 0)
+			(at 46.99 1025.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3825,7 +7257,147 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 176.53 1071.12 0)
+			(at 46.99 1125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e3502687-9e09-41d2-975d-6b71accdb7fe")
+		)
+		(pin "1"
+			(uuid "325f5bd3-b387-4b4a-9180-5f2abc80800f")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:PTS810SJK250SMTR_LFS")
+		(at 135.89 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b5e4100-6adc-4145-b404-d4235109443b")
+		(property "Reference" "S1"
+			(at 151.13 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTS810SJK250SMTR_LFS"
+			(at 151.13 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PTS810SJK250SMTRLFS"
+			(at 162.56 121.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
+			(at 162.56 221.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "TACTILE SWITCH, SPST, 0.05A, 16VDC, SMD"
+			(at 135.89 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.7"
+			(at 162.56 421.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "C & K COMPONENTS"
+			(at 162.56 521.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PTS810SJK250SMTR LFS"
+			(at 162.56 621.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "611-PTS810SJK250SMTR"
+			(at 162.56 721.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CK/PTS810SJK250SMTR-LFS?qs=Imq1NPwxi77Ow0tzRIznfA%3D%3D"
+			(at 162.56 821.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 162.56 921.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 162.56 1021.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3856,43 +7428,33 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 153.67 139.7 0)
+		(lib_id "sb-cdh:0603YC104K4T2A")
+		(at 180.34 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1131d3df-bc7e-407a-b3ce-cca0511e142f")
-		(property "Reference" "C9"
-			(at 160.02 132.08 0)
+		(uuid "13c4fc94-d148-4a26-ba47-34003d06e084")
+		(property "Reference" "C7"
+			(at 186.69 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "GCM1885C2A200JA16D"
-			(at 160.02 134.62 0)
+		(property "Value" "0603YC104K4T2A"
+			(at 186.69 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "GCM188"
-			(at 162.56 235.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 162.56 335.89 0)
+		(property "Footprint" "CAPC1608X90N"
+			(at 189.23 214.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3901,8 +7463,18 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC, 0603"
-			(at 153.67 139.7 0)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
+			(at 189.23 314.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
+			(at 180.34 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3911,7 +7483,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 162.56 535.89 0)
+			(at 189.23 514.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3920,8 +7492,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "Murata Electronics"
-			(at 162.56 635.89 0)
+		(property "Manufacturer_Name" "Kyocera AVX"
+			(at 189.23 614.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3930,8 +7502,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 162.56 735.89 0)
+		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
+			(at 189.23 714.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3940,8 +7512,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 162.56 835.89 0)
+		(property "Mouser Part Number" "581-0603YC104K4"
+			(at 189.23 814.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3950,8 +7522,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 162.56 935.89 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
+			(at 189.23 914.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3960,8 +7532,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" ""
-			(at 162.56 1035.89 0)
+		(property "Arrow Part Number" "0603YC104K4T2A"
+			(at 189.23 1014.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3970,8 +7542,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Price/Stock" ""
-			(at 162.56 1135.89 0)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
+			(at 189.23 1114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3981,10 +7553,1931 @@
 			)
 		)
 		(pin "1"
-			(uuid "8137eed2-5544-4493-bd4e-875f149e85f5")
+			(uuid "a14f8361-1c41-4ca0-8e85-00146f652a1d")
 		)
 		(pin "2"
-			(uuid "cf089cfc-3c2a-41e6-8ba1-2c302e9ef8d0")
+			(uuid "61865b7f-c61e-41a6-9a10-c0885c09183a")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:GCM1885C2A200JA16D")
+		(at 223.52 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16bd9cc9-0ef1-4424-a2c3-b3541940048d")
+		(property "Reference" "C10"
+			(at 229.87 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GCM1885C2A200JA16D"
+			(at 229.87 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GCM188"
+			(at 232.41 190.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
+			(at 232.41 290.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "MLCC, 0603"
+			(at 223.52 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 232.41 490.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 232.41 590.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
+			(at 232.41 690.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
+			(at 232.41 790.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
+			(at 232.41 890.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 232.41 990.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 232.41 1090.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2b78b732-3e44-4fc9-85ab-e8ab3f62030d")
+		)
+		(pin "1"
+			(uuid "463f625b-263e-474d-91e3-eb09f50630c1")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:TLV73333PQDBVRQ1")
+		(at 41.91 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2404775d-3771-4d65-bd0e-ecea0f0da77a")
+		(property "Reference" "IC3"
+			(at 54.61 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV73333PQDBVRQ1"
+			(at 54.61 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SOT95P280X145-5N"
+			(at 63.5 144.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/TLV733P-Q1"
+			(at 63.5 244.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Automotive capacitor-free 300-mA LDO regulator with foldback current limit for portable devices"
+			(at 41.91 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.45"
+			(at 63.5 444.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 63.5 544.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TLV73333PQDBVRQ1"
+			(at 63.5 644.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "595-TLV73333PQDBVRQ1"
+			(at 63.5 744.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TLV73333PQDBVRQ1?qs=9r4v7xj2LnnYANXVL3PB4Q%3D%3D"
+			(at 63.5 844.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "TLV73333PQDBVRQ1"
+			(at 63.5 944.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tlv73333pqdbvrq1/texas-instruments?region=nac"
+			(at 63.5 1044.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "ee72c87e-f1b4-4053-8f83-34c3f8ce14e7")
+		)
+		(pin "4"
+			(uuid "dd324d51-a4ef-484b-8493-d3073b614939")
+		)
+		(pin "1"
+			(uuid "3317a558-d561-4af7-b94a-3bc7088714b5")
+		)
+		(pin "3"
+			(uuid "be490774-f095-4474-bfdb-ba8591c7eaa1")
+		)
+		(pin "2"
+			(uuid "428f010c-0a19-43cf-a2b3-37f7c3ed349b")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "IC3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:GCM1885C2A200JA16D")
+		(at 223.52 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "282457f3-dd2c-4e13-9bde-469122c42020")
+		(property "Reference" "C11"
+			(at 229.87 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GCM1885C2A200JA16D"
+			(at 229.87 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GCM188"
+			(at 232.41 202.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
+			(at 232.41 302.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "MLCC, 0603"
+			(at 223.52 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 232.41 502.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 232.41 602.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
+			(at 232.41 702.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
+			(at 232.41 802.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
+			(at 232.41 902.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 232.41 1002.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 232.41 1102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a7957c95-9832-475b-91d2-fec9f119726e")
+		)
+		(pin "1"
+			(uuid "da332010-82f2-4ce2-84b3-b194360aa002")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SML-D12P8WT86C")
+		(at 105.41 180.34 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "295a8c73-4062-4260-bfc0-b217259561eb")
+		(property "Reference" "LED2"
+			(at 97.79 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SML-D12P8WT86C"
+			(at 97.79 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LEDM1620X150N"
+			(at 92.71 273.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-39/8731.pdf"
+			(at 92.71 373.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "ROHM - SML-D12P8WT86C - LED, AEC-Q101, GREEN, 6.3MCD, SMD, 0603"
+			(at 105.41 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.5"
+			(at 92.71 573.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "ROHM Semiconductor"
+			(at 92.71 673.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SML-D12P8WT86C"
+			(at 92.71 773.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "755-SML-D12P8WT86C"
+			(at 92.71 873.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/SML-D12P8WT86C?qs=HXFqYaX1Q2wFepzn1zWRrg%3D%3D"
+			(at 92.71 973.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 92.71 1073.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 92.71 1173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f34aec1d-aafc-479f-b5fe-0aef5a1c0665")
+		)
+		(pin "1"
+			(uuid "fb8a6296-0116-4b10-8e9a-fe77704c45d4")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "LED2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:0603YC104K4T2A")
+		(at 148.59 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d5112f0-ba0d-46b5-993d-6e54c1f43e67")
+		(property "Reference" "C4"
+			(at 154.94 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603YC104K4T2A"
+			(at 154.94 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAPC1608X90N"
+			(at 157.48 141.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
+			(at 157.48 241.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
+			(at 148.59 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 157.48 441.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Kyocera AVX"
+			(at 157.48 541.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
+			(at 157.48 641.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "581-0603YC104K4"
+			(at 157.48 741.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
+			(at 157.48 841.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "0603YC104K4T2A"
+			(at 157.48 941.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
+			(at 157.48 1041.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97b1e4b7-5ebe-4567-bb90-c1b4fd90b902")
+		)
+		(pin "2"
+			(uuid "98209237-86ed-42b0-b915-fde229b4531c")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:IS25LP128F-JBLA3")
+		(at 186.69 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e81fce5-2e7d-4990-9a8c-6f2da8cd048d")
+		(property "Reference" "IC2"
+			(at 214.63 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IS25LP128F-JBLA3"
+			(at 214.63 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SOIC127P790X216-8N"
+			(at 238.76 127.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+			(at 238.76 227.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "NOR Flash 128M 2.3-3.6V 166Mhz Serial NOR Flash"
+			(at 186.69 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.16"
+			(at 238.76 427.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Integrated Silicon Solution Inc."
+			(at 238.76 527.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "IS25LP128F-JBLA3"
+			(at 238.76 627.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "870-IS25LP128F-JBLA3"
+			(at 238.76 727.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ISSI/IS25LP128F-JBLA3?qs=f9yNj16SXrJUIEEJAN4gHA%3D%3D"
+			(at 238.76 827.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "IS25LP128F-JBLA3"
+			(at 238.76 927.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/is25lp128f-jbla3/integrated-silicon-solution-inc?region=nac"
+			(at 238.76 1027.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "88d26301-7fe0-490d-82e0-481a43ce7cbc")
+		)
+		(pin "3"
+			(uuid "d5bfbc22-ce71-4a54-b51e-4c8d0d0dc899")
+		)
+		(pin "1"
+			(uuid "199fed6d-88d5-49c5-8c47-c014c3e1aaca")
+		)
+		(pin "2"
+			(uuid "bc5950c4-fb59-486c-98da-b6b5dab749e4")
+		)
+		(pin "8"
+			(uuid "cea08030-bb1d-4bf6-a595-475896963d9d")
+		)
+		(pin "6"
+			(uuid "f002f076-2cb2-4065-a44c-ec03e334aad8")
+		)
+		(pin "4"
+			(uuid "59641dcd-934f-4cc1-8f76-e07565be9328")
+		)
+		(pin "7"
+			(uuid "f219fb55-d424-41e6-8c83-f012251ab58c")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "IC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:UJC-H-G-SMT-2-P6-TR")
+		(at 13.97 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38234f66-d18b-4fba-9984-0a9275ee1aec")
+		(property "Reference" "J2"
+			(at 29.21 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "UJC-H-G-SMT-2-P6-TR"
+			(at 29.21 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "UJCHGSMT2P6TR"
+			(at 40.64 191.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/ujc-h-g-smt-2-p6-tr.pdf"
+			(at 40.64 291.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Type C, Power Only, 30 Vac, 3 A, Horizontal, Gold plated 1u, Surface Mount,6 pin, USB Receptacle"
+			(at 13.97 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "3.36"
+			(at 40.64 491.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Same Sky"
+			(at 40.64 591.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "UJC-H-G-SMT-2-P6-TR"
+			(at 40.64 691.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "179-UJCHGSMT2P6TR"
+			(at 40.64 791.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/UJC-H-G-SMT-2-P6-TR?qs=IKkN%2F947nfApFV8T6rOqww%3D%3D"
+			(at 40.64 891.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 40.64 991.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 40.64 1091.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "B9"
+			(uuid "41ae5522-0377-433e-bff1-181dbe4d47dd")
+		)
+		(pin "B12"
+			(uuid "71e3d587-e2ba-4878-9651-27e039219186")
+		)
+		(pin "4"
+			(uuid "7828864e-e30c-4395-bb90-5fdb66831993")
+		)
+		(pin "A9"
+			(uuid "c2c9bf0b-71fb-47ef-96f9-410f128c1183")
+		)
+		(pin "A5"
+			(uuid "e2950484-f74b-454d-b689-b7b17974fd54")
+		)
+		(pin "A12"
+			(uuid "1821befc-e987-4771-8818-7262cb6e3653")
+		)
+		(pin "3"
+			(uuid "1bcaab71-e16d-4034-a678-c2caf54e666f")
+		)
+		(pin "2"
+			(uuid "2b3354d9-a43e-4512-9ed2-667bf3816159")
+		)
+		(pin "B5"
+			(uuid "79ebbf3e-ab50-4ac7-95cb-025852785ab9")
+		)
+		(pin "1"
+			(uuid "49916796-30ef-4cbe-b6c9-a2706c445615")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SML-D12P8WT86C")
+		(at 105.41 165.1 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f9c9c22-c899-463b-b252-3cf9c4086caf")
+		(property "Reference" "LED1"
+			(at 97.79 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SML-D12P8WT86C"
+			(at 97.79 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LEDM1620X150N"
+			(at 92.71 258.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-39/8731.pdf"
+			(at 92.71 358.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "ROHM - SML-D12P8WT86C - LED, AEC-Q101, GREEN, 6.3MCD, SMD, 0603"
+			(at 105.41 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.5"
+			(at 92.71 558.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "ROHM Semiconductor"
+			(at 92.71 658.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SML-D12P8WT86C"
+			(at 92.71 758.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "755-SML-D12P8WT86C"
+			(at 92.71 858.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/SML-D12P8WT86C?qs=HXFqYaX1Q2wFepzn1zWRrg%3D%3D"
+			(at 92.71 958.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 92.71 1058.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 92.71 1158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "98c6508c-fad4-4033-b031-4b2f4d248d8e")
+		)
+		(pin "2"
+			(uuid "bce237cc-5b74-4ee4-bab9-d8398d61f3f8")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-116-02-G-S")
+		(at 85.09 181.61 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "471ade48-2d44-45a4-bb5c-df220289a7c6")
+		(property "Reference" "J4"
+			(at 66.04 199.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-116-02-G-S"
+			(at 66.04 201.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-116-XX-Y-S"
+			(at -9.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at -109.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "16 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 85.09 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at -309.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at -409.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-116-02-G-S"
+			(at -509.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES11602GS"
+			(at -609.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CES-116-02-G-S?qs=0lQeLiL1qyaUwk%252BbRriGZA%3D%3D"
+			(at -709.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at -809.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at -909.83 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "5e182364-19d3-4da5-8c2d-ba83c05e403a")
+		)
+		(pin "6"
+			(uuid "dd8e38a2-dd83-458e-af76-60143b0bfa21")
+		)
+		(pin "3"
+			(uuid "37fe4ec5-e3aa-4654-8405-4522c884d37d")
+		)
+		(pin "15"
+			(uuid "396c83fa-60c1-4211-af08-28c4f13d4999")
+		)
+		(pin "9"
+			(uuid "9272c8e6-98d7-43ad-a017-577af6fe986b")
+		)
+		(pin "12"
+			(uuid "350d8ea1-ac16-4bd6-b95f-26148da4b8ce")
+		)
+		(pin "14"
+			(uuid "daf36bcc-c371-4af6-a8fa-7db34318e417")
+		)
+		(pin "13"
+			(uuid "843517e0-8b3c-4524-9880-5553a6d1dc8b")
+		)
+		(pin "10"
+			(uuid "511f8145-4435-44d3-a72c-3a5aae55b302")
+		)
+		(pin "1"
+			(uuid "a5da8c17-48a1-4ec2-8839-12e6f3fbc8d9")
+		)
+		(pin "8"
+			(uuid "c23e43b1-7159-4933-90b3-3ff42450b059")
+		)
+		(pin "11"
+			(uuid "28ffc65b-1d44-47c5-8893-51f0fa3f7c02")
+		)
+		(pin "5"
+			(uuid "fa35222c-2aa2-4ddf-ba1d-e2666dbec0f2")
+		)
+		(pin "2"
+			(uuid "29158ef5-bd85-4ea4-9829-796ba845f54b")
+		)
+		(pin "16"
+			(uuid "e849adc8-3c93-4414-81ce-dcb9438ddc51")
+		)
+		(pin "7"
+			(uuid "e426ea74-1ab9-4704-8022-c247ca25a111")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SG73S1JTTD1001F")
+		(at 69.85 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e471058-7e60-4716-aea4-6598b52c5e33")
+		(property "Reference" "R6"
+			(at 78.74 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SG73S1JTTD1001F"
+			(at 78.74 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RESC1608X55N"
+			(at 83.82 271.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
+			(at 83.82 371.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 0.33W 1Kohm 1% AEC-Q200"
+			(at 69.85 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 83.82 571.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 83.82 671.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SG73S1JTTD1001F"
+			(at 83.82 771.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 83.82 871.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 83.82 971.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 83.82 1071.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 83.82 1171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1e4ce9eb-2115-4fd6-9aaa-86b9774f9f5f")
+		)
+		(pin "1"
+			(uuid "63c633ba-583b-4e64-b56c-fdae15a5b045")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SG73P1JTTD5101F")
+		(at 33.02 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5186a710-7ffa-482d-92f8-8c823d408bd3")
+		(property "Reference" "R7"
+			(at 41.91 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SG73P1JTTD5101F"
+			(at 41.91 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RESC1608X55N"
+			(at 46.99 215.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73P.pdf"
+			(at 46.99 315.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "5.1 kOhms +/-1% 0.333W, 1/3W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200, Pulse Withstanding Thick Film"
+			(at 33.02 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 46.99 515.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 46.99 615.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SG73P1JTTD5101F"
+			(at 46.99 715.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 46.99 815.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 46.99 915.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 46.99 1015.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 46.99 1115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6120ca90-55fa-40af-9a31-1f9832672ac5")
+		)
+		(pin "1"
+			(uuid "1149bcd5-ddba-49d2-be8e-b93f696522d8")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-104-02-G-S")
+		(at 38.1 38.1 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63d57774-9f84-4362-8b29-49006c57ce41")
+		(property "Reference" "J7"
+			(at 27.94 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-104-02-G-S"
+			(at 27.94 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-104-XX-Y-S"
+			(at 21.59 -56.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at 21.59 -156.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 38.1 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 21.59 -356.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 21.59 -456.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-104-02-G-S"
+			(at 21.59 -556.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES10402GS"
+			(at 21.59 -656.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-CES10402GS"
+			(at 21.59 -756.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CES-104-02-G-S"
+			(at 21.59 -856.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ces-104-02-g-s/samtec"
+			(at 21.59 -956.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c2287f2e-0f93-44d1-bb94-d2d39e9c9925")
+		)
+		(pin "3"
+			(uuid "670f1630-3f2f-41c7-8027-e5741cd00288")
+		)
+		(pin "4"
+			(uuid "aa308ac9-80c7-492c-8711-90b13d70976d")
+		)
+		(pin "2"
+			(uuid "4d8fac56-4d3e-4f72-b29f-5146b9f4980a")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:0603YC104K4T2A")
+		(at 175.26 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66bb5df7-ab7b-4308-a0cd-dd3622d3a1f9")
+		(property "Reference" "C9"
+			(at 181.61 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603YC104K4T2A"
+			(at 181.61 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAPC1608X90N"
+			(at 184.15 120.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
+			(at 184.15 220.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
+			(at 175.26 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 184.15 420.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Kyocera AVX"
+			(at 184.15 520.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
+			(at 184.15 620.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "581-0603YC104K4"
+			(at 184.15 720.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
+			(at 184.15 820.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "0603YC104K4T2A"
+			(at 184.15 920.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
+			(at 184.15 1020.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "434e9040-9633-4ab9-8d90-82dd26c586ec")
+		)
+		(pin "2"
+			(uuid "0bbbac27-66d5-4415-b929-52e0315119b4")
 		)
 		(instances
 			(project "sb-cdh"
@@ -3996,43 +9489,33 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 113.03 165.1 0)
+		(lib_id "sb-cdh:SG73S1JTTD1002F")
+		(at 198.12 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1369eafd-12af-4176-bc68-a7da61bd15ec")
-		(property "Reference" "C5"
-			(at 119.38 157.48 0)
+		(uuid "6912be87-ba02-450a-b6bd-4d6d6d207299")
+		(property "Reference" "R3"
+			(at 207.01 15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "0603YC104K4T2A"
-			(at 119.38 160.02 0)
+		(property "Value" "SG73S1JTTD1002F"
+			(at 207.01 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
-			(at 121.92 261.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 121.92 361.29 0)
+		(property "Footprint" "RESC1608X55N"
+			(at 212.09 117.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4041,17 +9524,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 113.03 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.9"
-			(at 121.92 561.29 0)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
+			(at 212.09 217.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4060,8 +9534,17 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 121.92 661.29 0)
+		(property "Description" "Thick Film Resistors - SMD 0.33W 10Kohm 1% AEC-Q200"
+			(at 198.12 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 212.09 417.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4070,8 +9553,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 121.92 761.29 0)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 212.09 517.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4080,8 +9563,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 121.92 861.29 0)
+		(property "Manufacturer_Part_Number" "SG73S1JTTD1002F"
+			(at 212.09 617.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4090,8 +9573,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 121.92 961.29 0)
+		(property "Mouser Part Number" ""
+			(at 212.09 717.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4100,138 +9583,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 121.92 1061.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 121.92 1161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f42cd7b6-1ffb-4fa0-a407-cd67b04223b9")
-		)
-		(pin "2"
-			(uuid "7a6597db-4275-467c-8c7d-8846fbca1bf4")
-		)
-		(instances
-			(project "sb-cdh"
-				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 153.67 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2411d7ce-440f-4a25-9901-5f21cad18017")
-		(property "Reference" "C7"
-			(at 160.02 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GCM1885C2A200JA16D"
-			(at 160.02 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "GCM188"
-			(at 162.56 209.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 162.56 309.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "MLCC, 0603"
-			(at 153.67 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.9"
-			(at 162.56 509.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Murata Electronics"
-			(at 162.56 609.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 162.56 709.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 162.56 809.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 162.56 909.22 0)
+		(property "Mouser Price/Stock" ""
+			(at 212.09 817.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4241,7 +9594,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 162.56 1009.22 0)
+			(at 212.09 917.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4251,7 +9604,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 162.56 1109.22 0)
+			(at 212.09 1017.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4261,155 +9614,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "a920a206-89dc-43a4-8efb-d5697d96bd0e")
+			(uuid "1d824b44-a8f0-434b-8d65-e58d38af58e0")
 		)
 		(pin "2"
-			(uuid "3f3e865b-0e25-4969-8685-53a3d21e6193")
+			(uuid "5afb0798-6861-4133-a059-9b7eb8518af1")
 		)
 		(instances
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 177.8 113.03 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "48834db6-ee46-4d29-90b4-e3178a10edb8")
-		(property "Reference" "C8"
-			(at 184.15 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GCM1885C2A200JA16D"
-			(at 184.15 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "GCM188"
-			(at 186.69 209.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 186.69 309.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "MLCC, 0603"
-			(at 177.8 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.9"
-			(at 186.69 509.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Murata Electronics"
-			(at 186.69 609.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 186.69 709.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 186.69 809.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 186.69 909.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 186.69 1009.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 186.69 1109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5cb20a8b-9da1-4a67-8a68-1fbc175a0b4d")
-		)
-		(pin "2"
-			(uuid "b304771e-b419-45fc-87c7-83e932c5fab4")
-		)
-		(instances
-			(project "sb-cdh"
-				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C8")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4417,16 +9630,16 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 110.49 38.1 0)
+		(at 177.8 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "79f57b2b-91a9-446d-961f-d7e58bb89549")
-		(property "Reference" "C2"
-			(at 116.84 30.48 0)
+		(uuid "6a67ba8b-63cc-4d6d-9542-90a4716f17aa")
+		(property "Reference" "C6"
+			(at 184.15 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4434,7 +9647,7 @@
 			)
 		)
 		(property "Value" "0603YC104K4T2A"
-			(at 116.84 33.02 0)
+			(at 184.15 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4442,7 +9655,7 @@
 			)
 		)
 		(property "Footprint" "CAPC1608X90N"
-			(at 119.38 134.29 0)
+			(at 186.69 163.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4452,7 +9665,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 119.38 234.29 0)
+			(at 186.69 263.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4462,7 +9675,7 @@
 			)
 		)
 		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 110.49 38.1 0)
+			(at 177.8 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4471,7 +9684,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 119.38 434.29 0)
+			(at 186.69 463.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4481,7 +9694,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 119.38 534.29 0)
+			(at 186.69 563.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4491,7 +9704,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 119.38 634.29 0)
+			(at 186.69 663.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4501,7 +9714,7 @@
 			)
 		)
 		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 119.38 734.29 0)
+			(at 186.69 763.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4511,7 +9724,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 119.38 834.29 0)
+			(at 186.69 863.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4521,7 +9734,7 @@
 			)
 		)
 		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 119.38 934.29 0)
+			(at 186.69 963.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4531,7 +9744,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 119.38 1034.29 0)
+			(at 186.69 1063.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4541,15 +9754,158 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf2d6228-4428-4a9c-8778-6a32d7c77a64")
+			(uuid "61206de2-ff8e-470f-bd0f-925d8e7e897b")
 		)
 		(pin "2"
-			(uuid "bf60a42d-0346-426c-a859-052a0a8a330c")
+			(uuid "5fddc2f4-1be7-4a89-87ea-384ece2b80ea")
 		)
 		(instances
 			(project "sb-cdh"
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C2")
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:BAT54SQ-7-F")
+		(at 185.42 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76e6b631-0116-4079-a9f5-5c68ca88fcb4")
+		(property "Reference" "D1"
+			(at 196.85 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54SQ-7-F"
+			(at 196.85 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SOT96P240X110-3N"
+			(at 204.47 244.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/BAT54Q_AQ_CQ_SQ.pdf"
+			(at 204.47 344.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode Array 1 Pair Series Connection 30 V 200mA (DC) Surface Mount TO-236-3, SC-59, SOT-23-3"
+			(at 185.42 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.1"
+			(at 204.47 544.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 204.47 644.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "BAT54SQ-7-F"
+			(at 204.47 744.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "621-BAT54SQ-7-F"
+			(at 204.47 844.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/BAT54SQ-7-F/?qs=vdQOMtKMWaAKaYcjx11stw%3D%3D"
+			(at 204.47 944.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "BAT54SQ-7-F"
+			(at 204.47 1044.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/bat54sq-7-f/diodes-incorporated?utm_currency=USD&region=europe"
+			(at 204.47 1144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3f8a356d-7905-4650-ba8d-d0270dadfe10")
+		)
+		(pin "1"
+			(uuid "1010b802-fce5-41ee-874b-f510da05170d")
+		)
+		(pin "3"
+			(uuid "8c043c36-9d4a-4711-bae6-45f6a25df9f0")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -4557,7 +9913,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:STM32L496VGT3")
-		(at 123.19 128.27 180)
+		(at 163.83 129.54 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4566,7 +9922,7 @@
 		(fields_autoplaced yes)
 		(uuid "7da5e8a0-6436-4553-b6e5-2b6954d04b68")
 		(property "Reference" "IC1"
-			(at 127 61.8138 0)
+			(at 167.64 63.0838 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4574,7 +9930,7 @@
 			)
 		)
 		(property "Value" "STM32L496VGT3"
-			(at 127 64.3538 0)
+			(at 167.64 65.6238 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4582,7 +9938,7 @@
 			)
 		)
 		(property "Footprint" "QFP50P1600X1600X160-100N"
-			(at 50.8 48.59 0)
+			(at 91.44 49.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4592,7 +9948,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32l496ag.pdf"
-			(at 50.8 -51.41 0)
+			(at 91.44 -50.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4602,7 +9958,7 @@
 			)
 		)
 		(property "Description" "STMICROELECTRONICS - STM32L496VGT3 - MCU, ARM CORTEX-M4, 80MHZ, LQFP-100"
-			(at 123.19 128.27 0)
+			(at 163.83 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4611,7 +9967,7 @@
 			)
 		)
 		(property "Height" "1.6"
-			(at 50.8 -251.41 0)
+			(at 91.44 -250.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4621,7 +9977,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "STMicroelectronics"
-			(at 50.8 -351.41 0)
+			(at 91.44 -350.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4631,7 +9987,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "STM32L496VGT3"
-			(at 50.8 -451.41 0)
+			(at 91.44 -450.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4641,7 +9997,7 @@
 			)
 		)
 		(property "Mouser Part Number" "511-STM32L496VGT3"
-			(at 50.8 -551.41 0)
+			(at 91.44 -550.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4651,7 +10007,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32L496VGT3?qs=Mv7BduZupUg9cKt2ApGPkw%3D%3D"
-			(at 50.8 -651.41 0)
+			(at 91.44 -650.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4661,7 +10017,7 @@
 			)
 		)
 		(property "Arrow Part Number" "STM32L496VGT3"
-			(at 50.8 -751.41 0)
+			(at 91.44 -750.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4671,7 +10027,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/stm32l496vgt3/stmicroelectronics?region=nac"
-			(at 50.8 -851.41 0)
+			(at 91.44 -850.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4990,43 +10346,33 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 54.61 38.1 0)
+		(lib_id "sb-cdh:GCM1885C2A200JA16D")
+		(at 208.28 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "97fadca2-f22c-46a9-ac9f-04e6c4de7d30")
-		(property "Reference" "C3"
-			(at 60.96 30.48 0)
+		(uuid "8649a32e-fa22-43a9-a09e-78dbc46c4e8e")
+		(property "Reference" "C12"
+			(at 214.63 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "0603YC104K4T2A"
-			(at 60.96 33.02 0)
+		(property "Value" "GCM1885C2A200JA16D"
+			(at 214.63 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
-			(at 63.5 134.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 63.5 234.29 0)
+		(property "Footprint" "GCM188"
+			(at 217.17 218.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5035,8 +10381,18 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 54.61 38.1 0)
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
+			(at 217.17 318.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "MLCC, 0603"
+			(at 208.28 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5045,7 +10401,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 63.5 434.29 0)
+			(at 217.17 518.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5054,8 +10410,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 63.5 534.29 0)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 217.17 618.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5064,8 +10420,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 63.5 634.29 0)
+		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
+			(at 217.17 718.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5074,8 +10430,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 63.5 734.29 0)
+		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
+			(at 217.17 818.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5084,8 +10440,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 63.5 834.29 0)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
+			(at 217.17 918.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5094,8 +10450,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 63.5 934.29 0)
+		(property "Arrow Part Number" ""
+			(at 217.17 1018.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5104,8 +10460,148 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 63.5 1034.29 0)
+		(property "Arrow Price/Stock" ""
+			(at 217.17 1118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "86834bbd-e760-4af4-a902-a85f15b5cdea")
+		)
+		(pin "1"
+			(uuid "3c2c5a08-af36-4ac5-955a-4d00187f3603")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SG73S1JTTD1002F")
+		(at 120.65 168.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b7af5a3-99f1-42c9-a6f0-ffdff57bd371")
+		(property "Reference" "R4"
+			(at 129.54 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SG73S1JTTD1002F"
+			(at 129.54 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RESC1608X55N"
+			(at 134.62 265.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
+			(at 134.62 365.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 0.33W 10Kohm 1% AEC-Q200"
+			(at 120.65 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 134.62 565.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 134.62 665.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SG73S1JTTD1002F"
+			(at 134.62 765.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 134.62 865.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 134.62 965.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 134.62 1065.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 134.62 1165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5115,10 +10611,290 @@
 			)
 		)
 		(pin "1"
-			(uuid "62e6e22e-9045-4555-af3e-0d8e895a1f70")
+			(uuid "d505e62b-5f85-4684-959f-8107a6667515")
 		)
 		(pin "2"
-			(uuid "2fd8f930-7ff1-48e5-a240-1890d251ebdf")
+			(uuid "ca46ec1a-3488-42e1-8e5e-b00edbfa92d9")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:597D158X9004R2T")
+		(at 245.11 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90b14ffe-bc99-4b20-b939-7e7acd299241")
+		(property "Reference" "C14"
+			(at 251.46 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "597D158X9004R2T"
+			(at 251.46 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAPPC5660X400N"
+			(at 254 247.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/doc?40047"
+			(at 254 347.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solid Tantalum Chip Capacitors TANTAMOUNT(TM), Ultra-Low ESR, Conformal Coated, Maximum CV"
+			(at 245.11 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "4"
+			(at 254 547.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Vishay"
+			(at 254 647.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "597D158X9004R2T"
+			(at 254 747.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "71-597D158X9004R2T"
+			(at 254 847.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Sprague/597D158X9004R2T?qs=wyabT2F2BaPMz6s8HJXVRg%3D%3D"
+			(at 254 947.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "597D158X9004R2T"
+			(at 254 1047.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/597d158x9004r2t/vishay"
+			(at 254 1147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b299d421-15ec-49a9-8c06-69ab147ad6f9")
+		)
+		(pin "2"
+			(uuid "4fca0d63-82ff-4182-ad85-57f7a888ff55")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:0603YC104K4T2A")
+		(at 90.17 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "921a266d-4649-4718-8546-6dd6e93f9e83")
+		(property "Reference" "C3"
+			(at 96.52 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603YC104K4T2A"
+			(at 96.52 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CAPC1608X90N"
+			(at 99.06 141.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
+			(at 99.06 241.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
+			(at 90.17 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 99.06 441.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Kyocera AVX"
+			(at 99.06 541.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
+			(at 99.06 641.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "581-0603YC104K4"
+			(at 99.06 741.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
+			(at 99.06 841.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "0603YC104K4T2A"
+			(at 99.06 941.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
+			(at 99.06 1041.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0fd87d7c-0b2a-465f-bd82-9db2b4d07ac7")
+		)
+		(pin "2"
+			(uuid "cce455f5-5b98-4707-b4ef-09968cfc1ff0")
 		)
 		(instances
 			(project ""
@@ -5131,16 +10907,16 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 22.86 128.27 0)
+		(at 233.68 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bacb324f-a8b5-45db-a9c3-acdecbefb18b")
-		(property "Reference" "C4"
-			(at 29.21 120.65 0)
+		(uuid "9316e3f6-3c7c-497c-95ff-96b9d499d6df")
+		(property "Reference" "C8"
+			(at 240.03 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5148,7 +10924,7 @@
 			)
 		)
 		(property "Value" "0603YC104K4T2A"
-			(at 29.21 123.19 0)
+			(at 240.03 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5156,7 +10932,7 @@
 			)
 		)
 		(property "Footprint" "CAPC1608X90N"
-			(at 31.75 224.46 0)
+			(at 242.57 121.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5166,7 +10942,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 31.75 324.46 0)
+			(at 242.57 221.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5176,7 +10952,7 @@
 			)
 		)
 		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 22.86 128.27 0)
+			(at 233.68 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5185,7 +10961,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 31.75 524.46 0)
+			(at 242.57 421.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5195,7 +10971,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 31.75 624.46 0)
+			(at 242.57 521.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5205,7 +10981,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 31.75 724.46 0)
+			(at 242.57 621.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5215,7 +10991,7 @@
 			)
 		)
 		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 31.75 824.46 0)
+			(at 242.57 721.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5225,7 +11001,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 31.75 924.46 0)
+			(at 242.57 821.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5235,7 +11011,7 @@
 			)
 		)
 		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 31.75 1024.46 0)
+			(at 242.57 921.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5245,7 +11021,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 31.75 1124.46 0)
+			(at 242.57 1021.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5255,15 +11031,627 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb2769aa-9df1-4e86-adb1-d19ff96b86a1")
+			(uuid "da5d543e-051b-4775-8aa1-fb5190a5287d")
 		)
 		(pin "2"
-			(uuid "8ff4d8a1-5a6f-4914-b0b4-a691122c671c")
+			(uuid "abec6047-91a1-4535-98c4-a4a13e9a6531")
 		)
 		(instances
 			(project "sb-cdh"
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C4")
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-104-02-G-S")
+		(at 241.3 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9eb88e61-29c9-45bf-b27e-58b91ca30525")
+		(property "Reference" "J5"
+			(at 251.46 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-104-02-G-S"
+			(at 251.46 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-104-XX-Y-S"
+			(at 257.81 253.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at 257.81 353.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 241.3 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 257.81 553.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 257.81 653.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-104-02-G-S"
+			(at 257.81 753.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES10402GS"
+			(at 257.81 853.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-CES10402GS"
+			(at 257.81 953.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CES-104-02-G-S"
+			(at 257.81 1053.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ces-104-02-g-s/samtec"
+			(at 257.81 1153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "44547c51-05e7-4028-bed4-385b185939dd")
+		)
+		(pin "3"
+			(uuid "8d1f1841-54eb-456d-813a-53266f52fccd")
+		)
+		(pin "1"
+			(uuid "40acd47a-4af4-44dc-b9de-de837a02a546")
+		)
+		(pin "2"
+			(uuid "f70b0d40-f3b1-4ff3-afd8-f3bb1e523304")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-116-02-G-S")
+		(at 69.85 34.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4f4d1af-d509-4e38-80cf-cd2e5aaf9e6f")
+		(property "Reference" "J3"
+			(at 88.9 13.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-116-02-G-S"
+			(at 88.9 16.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-116-XX-Y-S"
+			(at 164.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at 264.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "16 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 69.85 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 464.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 564.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-116-02-G-S"
+			(at 664.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES11602GS"
+			(at 764.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CES-116-02-G-S?qs=0lQeLiL1qyaUwk%252BbRriGZA%3D%3D"
+			(at 864.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 964.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 1064.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "13"
+			(uuid "491281dd-7001-4efa-ac6e-b84fafaaba79")
+		)
+		(pin "5"
+			(uuid "1d45cd84-0059-4b46-85fc-a8492ac2bf94")
+		)
+		(pin "7"
+			(uuid "e0cb30a1-db1c-4a6c-b283-12d7ec9d856b")
+		)
+		(pin "2"
+			(uuid "84952675-cecc-49b3-8bbc-f4f329b12b53")
+		)
+		(pin "9"
+			(uuid "fc9b8931-e59f-4fd5-ad4c-066b21530655")
+		)
+		(pin "4"
+			(uuid "22d35c3d-3882-4ac1-b132-d25a5b0a01ea")
+		)
+		(pin "11"
+			(uuid "ba7c685e-edd6-43c6-ab78-a85dc06743bc")
+		)
+		(pin "8"
+			(uuid "8188e1e9-5a94-49f2-9eb8-d5fdb5848a3c")
+		)
+		(pin "15"
+			(uuid "102a8c92-e4d5-455c-96d6-7f548e2ca9ed")
+		)
+		(pin "10"
+			(uuid "07ff12da-941a-4367-847a-9612bfffd381")
+		)
+		(pin "6"
+			(uuid "1e25058f-d533-410c-89a8-a74b9337c5a8")
+		)
+		(pin "14"
+			(uuid "e31e9add-92d9-4547-af03-11bd811e648c")
+		)
+		(pin "16"
+			(uuid "a50c96df-2f52-4b53-84f0-5798e83c2f65")
+		)
+		(pin "12"
+			(uuid "f607fb52-46c7-4682-8b60-9326d811e5fc")
+		)
+		(pin "1"
+			(uuid "8cb4bc0c-c984-48e4-8439-d7fcc87debe4")
+		)
+		(pin "3"
+			(uuid "44f14550-cbc5-4d89-86e0-48928c8df33e")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CRCW0603100RFKEAHP")
+		(at 218.44 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abedad81-3991-4970-a48c-357ea0eddbe7")
+		(property "Reference" "R2"
+			(at 227.33 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CRCW0603100RFKEAHP"
+			(at 227.33 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RESC1608X50N"
+			(at 232.41 253.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.farnell.com/datasheets/1885357.pdf"
+			(at 232.41 353.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "CRCW Power Resistor 0603 0.25W 100R 1% Vishay CRCW Series Thick Film Power Resistor 0603 Case 100 +/-1% 0.1W +/-100ppm/K"
+			(at 218.44 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.5"
+			(at 232.41 553.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Vishay"
+			(at 232.41 653.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CRCW0603100RFKEAHP"
+			(at 232.41 753.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "71-CRCW0603100RFKEAH"
+			(at 232.41 853.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/CRCW0603100RFKEAHP?qs=k2%2FDWSARqgFge2%2F4aMqsYg%3D%3D"
+			(at 232.41 953.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CRCW0603100RFKEAHP"
+			(at 232.41 1053.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/crcw0603100rfkeahp/vishay?utm_currency=USD&region=nac"
+			(at 232.41 1153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4dc32dc6-a78c-48a5-9a88-e842447c34f0")
+		)
+		(pin "1"
+			(uuid "608be7be-b822-42c4-bd6a-2e459e907699")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:DMG2305UXQ-7")
+		(at 171.45 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2a899d4-135e-41f5-8a80-fb313157f874")
+		(property "Reference" "Q1"
+			(at 182.88 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DMG2305UXQ-7"
+			(at 182.88 163.8299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SOT96P240X110-3N"
+			(at 182.88 263.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/DMG2305UXQ.pdf"
+			(at 182.88 363.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "MOSFET MOSFET BVDSS"
+			(at 171.45 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.1"
+			(at 182.88 563.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 182.88 663.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "DMG2305UXQ-7"
+			(at 182.88 763.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "621-DMG2305UXQ-7"
+			(at 182.88 863.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2305UXQ-7?qs=60RJRzIpcl%2FUiAojHt1c9w%3D%3D"
+			(at 182.88 963.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "DMG2305UXQ-7"
+			(at 182.88 1063.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dmg2305uxq-7/diodes-incorporated?utm_currency=USD&region=europe"
+			(at 182.88 1163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "c84616ee-ed46-49c1-9031-3be92eb2413c")
+		)
+		(pin "2"
+			(uuid "606f4d17-456d-4e03-9561-5f38f81f6d15")
+		)
+		(pin "1"
+			(uuid "8fca94ea-fe8e-4ee7-86e7-765e5bae150c")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -5271,16 +11659,15 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 158.75 63.5 0)
+		(at 161.29 157.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bb477565-90f8-4d5c-9b1d-c950fc05258b")
-		(property "Reference" "C11"
-			(at 165.1 55.88 0)
+		(uuid "b745ad72-191f-4988-8ec8-efe8da2f62a0")
+		(property "Reference" "C5"
+			(at 154.94 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5288,7 +11675,7 @@
 			)
 		)
 		(property "Value" "0603YC104K4T2A"
-			(at 165.1 58.42 0)
+			(at 154.94 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5296,7 +11683,7 @@
 			)
 		)
 		(property "Footprint" "CAPC1608X90N"
-			(at 167.64 159.69 0)
+			(at 152.4 61.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5306,7 +11693,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 167.64 259.69 0)
+			(at 152.4 -38.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5316,7 +11703,7 @@
 			)
 		)
 		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 158.75 63.5 0)
+			(at 161.29 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5325,7 +11712,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 167.64 459.69 0)
+			(at 152.4 -238.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5335,7 +11722,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 167.64 559.69 0)
+			(at 152.4 -338.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5345,7 +11732,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 167.64 659.69 0)
+			(at 152.4 -438.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5355,7 +11742,7 @@
 			)
 		)
 		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 167.64 759.69 0)
+			(at 152.4 -538.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5365,7 +11752,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 167.64 859.69 0)
+			(at 152.4 -638.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5375,7 +11762,7 @@
 			)
 		)
 		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 167.64 959.69 0)
+			(at 152.4 -738.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5385,7 +11772,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 167.64 1059.69 0)
+			(at 152.4 -838.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5395,15 +11782,309 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f25390b-dd3a-47a0-9446-c46907fb8314")
+			(uuid "87d6a4d7-fee3-4651-925f-782c071d466e")
 		)
 		(pin "2"
-			(uuid "e573c074-216a-4b3a-b7be-da1e99af96d3")
+			(uuid "f58c0715-e3ed-4c8b-8b3c-e4ae4efea53c")
 		)
 		(instances
 			(project "sb-cdh"
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C11")
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-104-02-G-S")
+		(at 246.38 41.91 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6c3531f-80b9-45a4-bf54-541c8b1543f5")
+		(property "Reference" "J8"
+			(at 256.54 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-104-02-G-S"
+			(at 256.54 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-104-XX-Y-S"
+			(at 262.89 -53.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at 262.89 -153.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 246.38 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 262.89 -353.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 262.89 -453.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-104-02-G-S"
+			(at 262.89 -553.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES10402GS"
+			(at 262.89 -653.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-CES10402GS"
+			(at 262.89 -753.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CES-104-02-G-S"
+			(at 262.89 -853.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ces-104-02-g-s/samtec"
+			(at 262.89 -953.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "ff7c8daf-2ef0-4a71-bd1a-76680ed21198")
+		)
+		(pin "2"
+			(uuid "1827e1be-ce80-4d87-9fe9-ff4a82ecc9b8")
+		)
+		(pin "4"
+			(uuid "cef6d196-8a8b-461f-9e30-119c73a86e35")
+		)
+		(pin "1"
+			(uuid "bffca0d9-d06b-4990-a0ca-8f0db8604803")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CES-104-02-G-S")
+		(at 34.29 151.13 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "caee8b5f-1e4b-4cc2-874e-98210cc62260")
+		(property "Reference" "J6"
+			(at 24.13 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CES-104-02-G-S"
+			(at 24.13 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CES-104-XX-Y-S"
+			(at 17.78 246.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
+			(at 17.78 346.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Position, .100&quot; Closed Entry Low Profile Socket Strip"
+			(at 34.29 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 17.78 546.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 17.78 646.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CES-104-02-G-S"
+			(at 17.78 746.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CES10402GS"
+			(at 17.78 846.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-CES10402GS"
+			(at 17.78 946.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CES-104-02-G-S"
+			(at 17.78 1046.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ces-104-02-g-s/samtec"
+			(at 17.78 1146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "22897756-e2dc-400a-ad20-678d57dd723a")
+		)
+		(pin "3"
+			(uuid "ce357b03-e045-40b7-8e4a-3fe17ddee665")
+		)
+		(pin "1"
+			(uuid "32e3c8eb-28e6-4fe7-a972-84223904b274")
+		)
+		(pin "2"
+			(uuid "a98d3e94-dcac-4cd2-a076-69348746c6c0")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -5411,7 +12092,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:ABM8AIG-16.000MHz-12-2Z-T")
-		(at 152.4 97.79 0)
+		(at 185.42 101.6 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5420,7 +12101,7 @@
 		(fields_autoplaced yes)
 		(uuid "cead8fc8-f4e8-4eae-acce-e8f1c47150e5")
 		(property "Reference" "Y1"
-			(at 167.64 90.17 0)
+			(at 200.66 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5428,7 +12109,7 @@
 			)
 		)
 		(property "Value" "ABM8AIG-16.000MHz-12-2Z-T"
-			(at 167.64 92.71 0)
+			(at 200.66 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5436,7 +12117,7 @@
 			)
 		)
 		(property "Footprint" "ABM8AIG25000MHZ122ZT3"
-			(at 179.07 192.71 0)
+			(at 212.09 196.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5446,7 +12127,7 @@
 			)
 		)
 		(property "Datasheet" "https://abracon.com/AIGcrystals/ABM8AIG.pdf"
-			(at 179.07 292.71 0)
+			(at 212.09 296.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5456,7 +12137,7 @@
 			)
 		)
 		(property "Description" "Crystals 16MHz 12pF 20ppm ESR 70 -40C +125C"
-			(at 152.4 97.79 0)
+			(at 185.42 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5465,7 +12146,7 @@
 			)
 		)
 		(property "Height" "0.8"
-			(at 179.07 492.71 0)
+			(at 212.09 496.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5475,7 +12156,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "ABRACON"
-			(at 179.07 592.71 0)
+			(at 212.09 596.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5485,7 +12166,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ABM8AIG-16.000MHz-12-2Z-T"
-			(at 179.07 692.71 0)
+			(at 212.09 696.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5495,7 +12176,7 @@
 			)
 		)
 		(property "Mouser Part Number" "815-ABM8AIG16122ZT"
-			(at 179.07 792.71 0)
+			(at 212.09 796.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5505,7 +12186,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ABRACON/ABM8AIG-16.000MHz-12-2Z-T?qs=0lSvoLzn4L%252BUIAOr0k1I%2Fg%3D%3D"
-			(at 179.07 892.71 0)
+			(at 212.09 896.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5515,7 +12196,7 @@
 			)
 		)
 		(property "Arrow Part Number" "ABM8AIG-16.000MHZ-12-2Z-T"
-			(at 179.07 992.71 0)
+			(at 212.09 996.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5525,7 +12206,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/abm8aig-16.000mhz-12-2z-t/abracon?region=nac"
-			(at 179.07 1092.71 0)
+			(at 212.09 1096.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5556,43 +12237,35 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 177.8 139.7 0)
+		(lib_id "sb-cdh:GRT188C71C475KE13D")
+		(at 36.83 165.1 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d1c2587b-b607-4901-bffd-8cb59072880f")
-		(property "Reference" "C10"
-			(at 184.15 132.08 0)
+		(uuid "d062a815-7109-4c3a-af6a-15408c23b009")
+		(property "Reference" "C1"
+			(at 40.64 170.1799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GCM1885C2A200JA16D"
-			(at 184.15 134.62 0)
+		(property "Value" "GRT188C71C475KE13D"
+			(at 40.64 172.7199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "GCM188"
-			(at 186.69 235.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 186.69 335.89 0)
+		(property "Footprint" "GRT188"
+			(at -59.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5601,8 +12274,18 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC, 0603"
-			(at 177.8 139.7 0)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRT188C71C475KE13%23"
+			(at -159.36 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AEC-Q200 Compliant Chip Multilayer Ceramic Capacitors for Infotainment"
+			(at 36.83 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5610,8 +12293,8 @@
 				(hide yes)
 			)
 		)
-		(property "Height" "0.9"
-			(at 186.69 535.89 0)
+		(property "Height" "0.8"
+			(at -359.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5621,7 +12304,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Murata Electronics"
-			(at 186.69 635.89 0)
+			(at -459.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5630,8 +12313,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 186.69 735.89 0)
+		(property "Manufacturer_Part_Number" "GRT188C71C475KE13D"
+			(at -559.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5640,8 +12323,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 186.69 835.89 0)
+		(property "Mouser Part Number" "81-GRT188C71C475KE13"
+			(at -659.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5650,8 +12333,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 186.69 935.89 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRT188C71C475KE13D?qs=pUKx8fyJudC7lYX%252BQNKS7Q%3D%3D"
+			(at -759.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5660,8 +12343,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" ""
-			(at 186.69 1035.89 0)
+		(property "Arrow Part Number" "GRT188C71C475KE13D"
+			(at -859.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5670,148 +12353,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Price/Stock" ""
-			(at 186.69 1135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c7dfba11-44f7-4d74-ba92-69b904d00d47")
-		)
-		(pin "2"
-			(uuid "1c07b799-e963-4459-a6d6-7507ff1f8cdc")
-		)
-		(instances
-			(project "sb-cdh"
-				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sb-cdh:0603YC104K4T2A")
-		(at 130.81 102.87 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d5d9522c-0b7a-464e-beb0-203f0405ce02")
-		(property "Reference" "C1"
-			(at 137.16 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0603YC104K4T2A"
-			(at 137.16 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "CAPC1608X90N"
-			(at 139.7 199.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
-			(at 139.7 299.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
-			(at 130.81 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.9"
-			(at 139.7 499.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Kyocera AVX"
-			(at 139.7 599.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
-			(at 139.7 699.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "581-0603YC104K4"
-			(at 139.7 799.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
-			(at 139.7 899.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Part Number" "0603YC104K4T2A"
-			(at 139.7 999.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
-			(at 139.7 1099.06 0)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/grt188c71c475ke13d/murata-manufacturing?region=nac"
+			(at -959.36 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5821,10 +12364,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5750a45e-4506-49a3-ad29-3cd1708407f2")
+			(uuid "a69071af-d8ab-41c9-ace0-bc3d608a7ae8")
 		)
 		(pin "2"
-			(uuid "a7dded4f-721f-4d35-b489-a4f4b380a5aa")
+			(uuid "18118564-a1ce-4489-83b7-bfa7a373306b")
 		)
 		(instances
 			(project ""
@@ -5836,185 +12379,33 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:GRT188C71C475KE13D")
-		(at 24.13 26.67 270)
+		(lib_id "sb-cdh:CRCW0603100RFKEAHP")
+		(at 218.44 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "da4ac300-8c3c-4167-9e98-9f44e78c58b3")
-		(property "Reference" "C6"
-			(at 27.94 31.7499 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GRT188C71C475KE13D"
-			(at 27.94 34.2899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GRT188"
-			(at -72.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRT188C71C475KE13%23"
-			(at -172.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "AEC-Q200 Compliant Chip Multilayer Ceramic Capacitors for Infotainment"
-			(at 24.13 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.8"
-			(at -372.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Murata Electronics"
-			(at -472.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "GRT188C71C475KE13D"
-			(at -572.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "81-GRT188C71C475KE13"
-			(at -672.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRT188C71C475KE13D?qs=pUKx8fyJudC7lYX%252BQNKS7Q%3D%3D"
-			(at -772.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Part Number" "GRT188C71C475KE13D"
-			(at -872.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/grt188c71c475ke13d/murata-manufacturing?region=nac"
-			(at -972.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f808ab1a-cf7a-4f66-ba8e-30944e5290ab")
-		)
-		(pin "2"
-			(uuid "19865e2c-6e93-4d90-bd08-6cf429efb98c")
-		)
-		(instances
-			(project ""
-				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sb-cdh:SG73S1JTTD1002F")
-		(at 80.01 170.18 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dc15f94a-774b-4868-a844-2bd8ef093a7e")
+		(uuid "d497b942-5d8e-497b-aea2-c22af63931e5")
 		(property "Reference" "R1"
-			(at 88.9 163.83 0)
+			(at 227.33 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "SG73S1JTTD1002F"
-			(at 88.9 166.37 0)
+		(property "Value" "CRCW0603100RFKEAHP"
+			(at 227.33 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
-			(at 93.98 266.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
-			(at 93.98 366.37 0)
+		(property "Footprint" "RESC1608X50N"
+			(at 232.41 242.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6023,17 +12414,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Thick Film Resistors - SMD 0.33W 10Kohm 1% AEC-Q200"
-			(at 80.01 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.55"
-			(at 93.98 566.37 0)
+		(property "Datasheet" "http://www.farnell.com/datasheets/1885357.pdf"
+			(at 232.41 342.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6042,8 +12424,17 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "KOA Speer"
-			(at 93.98 666.37 0)
+		(property "Description" "CRCW Power Resistor 0603 0.25W 100R 1% Vishay CRCW Series Thick Film Power Resistor 0603 Case 100 +/-1% 0.1W +/-100ppm/K"
+			(at 218.44 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.5"
+			(at 232.41 542.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6052,8 +12443,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SG73S1JTTD1002F"
-			(at 93.98 766.37 0)
+		(property "Manufacturer_Name" "Vishay"
+			(at 232.41 642.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6062,8 +12453,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" ""
-			(at 93.98 866.37 0)
+		(property "Manufacturer_Part_Number" "CRCW0603100RFKEAHP"
+			(at 232.41 742.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6072,8 +12463,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" ""
-			(at 93.98 966.37 0)
+		(property "Mouser Part Number" "71-CRCW0603100RFKEAH"
+			(at 232.41 842.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6082,8 +12473,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" ""
-			(at 93.98 1066.37 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/CRCW0603100RFKEAHP?qs=k2%2FDWSARqgFge2%2F4aMqsYg%3D%3D"
+			(at 232.41 942.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6092,8 +12483,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Price/Stock" ""
-			(at 93.98 1166.37 0)
+		(property "Arrow Part Number" "CRCW0603100RFKEAHP"
+			(at 232.41 1042.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6102,11 +12493,21 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "826e2c19-70e0-42a1-98be-0189b3c92e8a")
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/crcw0603100rfkeahp/vishay?utm_currency=USD&region=nac"
+			(at 232.41 1142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "475900cf-cfbf-4812-9381-bfa50d5b2048")
+			(uuid "c93ffdeb-bc02-4d65-9a91-30b8ed686846")
+		)
+		(pin "1"
+			(uuid "a167c9d5-c77d-474e-9521-391b2b4e5c8d")
 		)
 		(instances
 			(project ""
@@ -6118,8 +12519,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 27.94 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbeefc82-bd21-45d9-8e57-0c2af4233e65")
+		(property "Reference" "J9"
+			(at 30.48 187.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 30.48 190.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "3be8a8b0-ca3b-4f8f-8198-db32f3123fea")
+		)
+		(pin "3"
+			(uuid "ef2832d1-91a3-41ef-b93d-02569ea86a39")
+		)
+		(pin "2"
+			(uuid "dae7d3ee-d353-4feb-b19e-7465d831e9a4")
+		)
+		(pin "1"
+			(uuid "1a1ee9ee-b494-49e5-8655-124071efa925")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "sb-cdh:ABS07AIG-32.768KHZ-T")
-		(at 154.94 127 0)
+		(at 187.96 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6128,7 +12605,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd849931-a6a6-42b1-b4dc-6b8b7e2258b6")
 		(property "Reference" "Y2"
-			(at 160.02 118.11 0)
+			(at 193.04 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6136,7 +12613,7 @@
 			)
 		)
 		(property "Value" "ABS07AIG-32.768KHZ-T"
-			(at 160.02 120.65 0)
+			(at 193.04 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6144,7 +12621,7 @@
 			)
 		)
 		(property "Footprint" "ABS07AIG"
-			(at 163.83 223.19 0)
+			(at 196.85 227 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6154,7 +12631,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.abracon.com/AIGcrystals/ABS07AIG.pdf"
-			(at 163.83 323.19 0)
+			(at 196.85 327 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6164,7 +12641,7 @@
 			)
 		)
 		(property "Description" "ABRACON - ABS07AIG-32.768KHZ-T - CRYSTAL, AEC-Q200, 32.768KHZ, 3.2X1.5MM"
-			(at 154.94 127 0)
+			(at 187.96 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6173,7 +12650,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 163.83 523.19 0)
+			(at 196.85 527 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6183,7 +12660,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "ABRACON"
-			(at 163.83 623.19 0)
+			(at 196.85 627 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6193,7 +12670,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ABS07AIG-32.768KHZ-T"
-			(at 163.83 723.19 0)
+			(at 196.85 727 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6203,7 +12680,7 @@
 			)
 		)
 		(property "Mouser Part Number" "815-S07AIG-32.768T"
-			(at 163.83 823.19 0)
+			(at 196.85 827 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6213,7 +12690,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ABRACON/ABS07AIG-32.768KHZ-T?qs=gG6m684uYP5oqwgXl1V4Jg%3D%3D"
-			(at 163.83 923.19 0)
+			(at 196.85 927 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6223,7 +12700,7 @@
 			)
 		)
 		(property "Arrow Part Number" "ABS07AIG-32.768KHZ-T"
-			(at 163.83 1023.19 0)
+			(at 196.85 1027 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6233,7 +12710,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/abs07aig-32.768khz-t/abracon?utm_currency=USD&region=nac"
-			(at 163.83 1123.19 0)
+			(at 196.85 1127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6258,43 +12735,174 @@
 		)
 	)
 	(symbol
-		(lib_id "sb-cdh:BAT54SQ-7-F")
-		(at 209.55 147.32 0)
+		(lib_id "sb-cdh:0603YC104K4T2A")
+		(at 82.55 139.7 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dfc29edb-b449-4025-a1dc-51f9f1be57e9")
+		(property "Reference" "C2"
+			(at 78.74 132.0799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0603YC104K4T2A"
+			(at 78.74 134.6199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CAPC1608X90N"
+			(at 178.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/06031A100FAT2A.pdf"
+			(at 278.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "AVX - 0603YC104K4T2A - CAP, MLCC, X7R, 100NF, 16V, 0603"
+			(at 82.55 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 478.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Kyocera AVX"
+			(at 578.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0603YC104K4T2A"
+			(at 678.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "581-0603YC104K4"
+			(at 778.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/AVX/0603YC104K4T2A/?qs=Cej1j9ztgjHj4I01NaBI3A%3D%3D"
+			(at 878.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "0603YC104K4T2A"
+			(at 978.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/0603yc104k4t2a/avx"
+			(at 1078.74 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "227b75c5-328f-44a6-a901-e93c803086bf")
+		)
+		(pin "2"
+			(uuid "dabc54ae-3493-498b-a9a0-c32b1f9d7267")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:GCM1885C2A200JA16D")
+		(at 208.28 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e94897b4-5e42-4312-817f-aba4e971be39")
-		(property "Reference" "D1"
-			(at 220.98 139.7 0)
+		(uuid "e12be220-7951-4d20-83c8-5f3587250756")
+		(property "Reference" "C13"
+			(at 214.63 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "BAT54SQ-7-F"
-			(at 220.98 142.24 0)
+		(property "Value" "GCM1885C2A200JA16D"
+			(at 214.63 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "SOT96P240X110-3N"
-			(at 228.6 242.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/BAT54Q_AQ_CQ_SQ.pdf"
-			(at 228.6 342.24 0)
+		(property "Footprint" "GCM188"
+			(at 217.17 230.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6303,17 +12911,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Diode Array 1 Pair Series Connection 30 V 200mA (DC) Surface Mount TO-236-3, SC-59, SOT-23-3"
-			(at 209.55 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "1.1"
-			(at 228.6 542.24 0)
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
+			(at 217.17 330.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6322,8 +12921,17 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "Diodes Incorporated"
-			(at 228.6 642.24 0)
+		(property "Description" "MLCC, 0603"
+			(at 208.28 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 217.17 530.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6332,8 +12940,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54SQ-7-F"
-			(at 228.6 742.24 0)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 217.17 630.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6342,8 +12950,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "621-BAT54SQ-7-F"
-			(at 228.6 842.24 0)
+		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
+			(at 217.17 730.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6352,8 +12960,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/BAT54SQ-7-F/?qs=vdQOMtKMWaAKaYcjx11stw%3D%3D"
-			(at 228.6 942.24 0)
+		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
+			(at 217.17 830.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6362,8 +12970,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" "BAT54SQ-7-F"
-			(at 228.6 1042.24 0)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
+			(at 217.17 930.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6372,8 +12980,18 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/bat54sq-7-f/diodes-incorporated?utm_currency=USD&region=europe"
-			(at 228.6 1142.24 0)
+		(property "Arrow Part Number" ""
+			(at 217.17 1030.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 217.17 1130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6383,18 +13001,343 @@
 			)
 		)
 		(pin "2"
-			(uuid "d49f710c-3843-4291-9924-f358eccf9ca9")
+			(uuid "70836881-6c25-4ee0-8ced-06d34272316e")
 		)
 		(pin "1"
-			(uuid "6757c415-bde8-4186-8b6e-6e0df6d2b4be")
+			(uuid "89776aea-b0bd-454b-9d85-facf1be45319")
 		)
-		(pin "3"
-			(uuid "1ccf0f62-280b-4b87-8c1f-241122bf7114")
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:SG73S1JTTD1001F")
+		(at 69.85 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3cb9cd9-c244-4f1e-b0fd-166b44b72e92")
+		(property "Reference" "R5"
+			(at 78.74 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SG73S1JTTD1001F"
+			(at 78.74 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RESC1608X55N"
+			(at 83.82 261.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
+			(at 83.82 361.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thick Film Resistors - SMD 0.33W 1Kohm 1% AEC-Q200"
+			(at 69.85 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 83.82 561.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KOA Speer"
+			(at 83.82 661.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SG73S1JTTD1001F"
+			(at 83.82 761.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 83.82 861.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 83.82 961.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 83.82 1061.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 83.82 1161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5689287e-bb87-4f87-bb0b-043ee08467e8")
+		)
+		(pin "1"
+			(uuid "7790e179-92cb-44d5-9f66-7d049330ffdf")
 		)
 		(instances
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
-					(reference "D1")
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-cdh:CLP-109-02-L-D-P-TR")
+		(at 237.49 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fed6dbbe-ac3d-474d-90d5-54a78aa31eb4")
+		(property "Reference" "J1"
+			(at 248.92 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLP-109-02-L-D-P-TR"
+			(at 248.92 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CLP-109-02-XXX-D-P-TR"
+			(at 256.54 157.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/erm8-xxx-xx.x-xxx-dv-xxxx-xx-mkt.pdf"
+			(at 256.54 257.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "18 Position Connector Header, Center Strip Contacts Surface Mount"
+			(at 237.49 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" ""
+			(at 256.54 457.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 256.54 557.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CLP-109-02-L-D-P-TR"
+			(at 256.54 657.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "200-CLP10902LDPTR"
+			(at 256.54 757.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CLP-109-02-L-D-P-TR?qs=0lQeLiL1qya8Lab9F20wnQ%3D%3D"
+			(at 256.54 857.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CLP-109-02-L-D-P-TR"
+			(at 256.54 957.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/clp-109-02-l-d-p-tr/samtec?region=nac"
+			(at 256.54 1057.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "12"
+			(uuid "2757fccb-158d-49c0-904d-83f0858047ba")
+		)
+		(pin "3"
+			(uuid "075758eb-e7e3-499b-ba85-58fd07144310")
+		)
+		(pin "11"
+			(uuid "9e3418b6-ecd5-4112-b531-3e81c1c96746")
+		)
+		(pin "16"
+			(uuid "c1cb0f80-4a1a-4a49-9672-af98ea7c20db")
+		)
+		(pin "2"
+			(uuid "2a908c6b-c7eb-4caf-a6d9-7d30c5ea57db")
+		)
+		(pin "15"
+			(uuid "e24257e0-c5fb-4c7e-b595-e684baedbf08")
+		)
+		(pin "7"
+			(uuid "4bcb0d79-ae93-4b51-bbb2-dca5501d1f63")
+		)
+		(pin "1"
+			(uuid "e7336ef3-aabb-401d-966e-41170aae9b78")
+		)
+		(pin "6"
+			(uuid "812c0b46-8510-4348-a49a-eda68226f0dc")
+		)
+		(pin "17"
+			(uuid "02fc328a-2fe1-4828-b037-80b4b05a0123")
+		)
+		(pin "13"
+			(uuid "4f42dbfe-381a-4a8e-b8d9-1ea343a4eb6a")
+		)
+		(pin "4"
+			(uuid "7f9ea533-d772-4137-bb7a-e89d84c21a72")
+		)
+		(pin "9"
+			(uuid "f05de477-9819-43d6-9da7-6bf3d02e77b5")
+		)
+		(pin "10"
+			(uuid "170cb90e-eeef-4161-9e90-85e7aecef1fe")
+		)
+		(pin "8"
+			(uuid "67bdcd34-02e7-4c1f-8f1a-5115dee5a227")
+		)
+		(pin "14"
+			(uuid "4344ad19-314f-4702-9ea5-3c6eb1dc79e7")
+		)
+		(pin "5"
+			(uuid "17b44da5-a125-4f6f-ac6b-b0a98cb733aa")
+		)
+		(pin "18"
+			(uuid "14da8ef5-aa4a-45bc-9006-60b2bac6c827")
+		)
+		(instances
+			(project ""
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "J1")
 					(unit 1)
 				)
 			)
