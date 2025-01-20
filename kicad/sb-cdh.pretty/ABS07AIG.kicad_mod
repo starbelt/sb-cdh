@@ -6,7 +6,7 @@
 	(descr "ABS07AIG")
 	(tags "Crystal or Oscillator")
 	(property "Reference" "Y**"
-		(at -0.553 -1.709 0)
+		(at 0 0 0)
 		(layer "F.SilkS")
 		(uuid "7ace6267-3692-41b9-a53b-fbb6ab1e1d8e")
 		(effects
@@ -17,7 +17,7 @@
 		)
 	)
 	(property "Value" "ABS07AIG"
-		(at -0.553 -1.709 0)
+		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
 		(uuid "7738ef2f-fe83-44e4-a0a9-0db8adf1af3d")
@@ -77,6 +77,46 @@
 		(uuid "fc293245-8987-4f06-8663-8538e0fb62cc")
 	)
 	(fp_line
+		(start -2.275 -1.4)
+		(end 2.275 -1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b9bb1ca6-4f74-4dde-bfd4-575327d75728")
+	)
+	(fp_line
+		(start -2.275 1.4)
+		(end -2.275 -1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "cb44708c-626b-48e0-8bfe-7d2265e92462")
+	)
+	(fp_line
+		(start -2.275 1.4)
+		(end 2.275 1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b1c02975-ffa6-4143-9854-c1d3ed1aece8")
+	)
+	(fp_line
+		(start 2.275 1.4)
+		(end 2.275 -1.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8fd9f6bf-d73b-4be9-8f2f-15180878ccc7")
+	)
+	(fp_line
 		(start -1.6 -0.75)
 		(end 1.6 -0.75)
 		(stroke
@@ -117,7 +157,7 @@
 		(uuid "8ec81282-87e5-4b9f-9208-8953eefca7a0")
 	)
 	(fp_text user "${REFERENCE}"
-		(at -0.553 -1.709 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "a16ee4d2-bbfe-4f22-85b8-b31daa0e08fc")
 		(effects

@@ -7551,18 +7551,6 @@
 		(uuid "0c1db831-a2c9-4ed0-9a6a-696e1072a5b4")
 	)
 	(junction
-		(at 181.61 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11d34e43-270a-4e5e-be8f-0d6ab20bc00c")
-	)
-	(junction
-		(at 212.09 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1db6f4d4-8223-47a4-8495-aa3d84fbb4fa")
-	)
-	(junction
 		(at 228.6 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7593,6 +7581,12 @@
 		(uuid "3eea9ae2-21ca-4602-92c6-a1698bf65b8d")
 	)
 	(junction
+		(at 186.69 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "428d0087-a606-4de4-99a7-434973d9e110")
+	)
+	(junction
 		(at 33.02 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7609,6 +7603,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fc03825-e693-4e02-a8d8-380507526104")
+	)
+	(junction
+		(at 212.09 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d3772ad-24e3-467b-8a04-0e8c29350d0a")
 	)
 	(junction
 		(at 163.83 76.2)
@@ -7629,16 +7629,16 @@
 		(uuid "a0febd06-1425-481c-82f0-ec49c876da86")
 	)
 	(junction
-		(at 186.69 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a84de7dc-1995-433f-9b6e-56028d0dac2d")
-	)
-	(junction
 		(at 158.75 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0291576-c47f-4ef9-8726-91f21c009f8a")
+	)
+	(junction
+		(at 181.61 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba6be00e-b4d0-47fd-88bf-c566611f7296")
 	)
 	(junction
 		(at 95.25 43.18)
@@ -7665,16 +7665,80 @@
 		(uuid "fd7bf3ef-b0b3-48f0-b7c9-7106a425c9bd")
 	)
 	(no_connect
+		(at 87.63 83.82)
+		(uuid "05505816-3f14-4d9e-a33b-c3e9e6fdd116")
+	)
+	(no_connect
+		(at 133.35 50.8)
+		(uuid "0682afd0-cb66-44ab-b8eb-d9c9902d8dd3")
+	)
+	(no_connect
+		(at 163.83 121.92)
+		(uuid "07502350-8c7c-41bc-a237-a80bd6d061f3")
+	)
+	(no_connect
+		(at 123.19 50.8)
+		(uuid "0a5e0061-0670-4414-92a6-ad735991f980")
+	)
+	(no_connect
+		(at 76.2 181.61)
+		(uuid "0a68a7d2-7a12-4d48-823e-586ea0a171f7")
+	)
+	(no_connect
 		(at 118.11 19.05)
 		(uuid "0b0824dd-164a-41dc-b6f4-ef10ad3c516e")
+	)
+	(no_connect
+		(at 163.83 91.44)
+		(uuid "13bf03bd-2188-4da5-83e9-fc2b1dc148ce")
+	)
+	(no_connect
+		(at 68.58 181.61)
+		(uuid "160ddcb1-de36-40a6-ab33-f6b96c004815")
+	)
+	(no_connect
+		(at 87.63 68.58)
+		(uuid "1a30dacf-b13e-4198-a4cf-d55263650ac6")
 	)
 	(no_connect
 		(at 133.35 19.05)
 		(uuid "1dc7e0de-62df-4b1a-895c-90d3f540c12a")
 	)
 	(no_connect
+		(at 87.63 76.2)
+		(uuid "2055c2c9-c1ae-42a4-bd81-b037ec6dd6e3")
+	)
+	(no_connect
+		(at 66.04 181.61)
+		(uuid "22fccb11-05b8-4aaa-a7d6-1a9aa0598d85")
+	)
+	(no_connect
+		(at 163.83 127)
+		(uuid "23d48f75-3ca7-4fbc-b355-e0cd0b7067cd")
+	)
+	(no_connect
+		(at 140.97 50.8)
+		(uuid "27ce29f2-b1a2-45f5-88ce-7d0fad7e1c24")
+	)
+	(no_connect
+		(at 50.8 181.61)
+		(uuid "27d946d7-356f-4fa2-ab57-d67b6969635f")
+	)
+	(no_connect
+		(at 87.63 93.98)
+		(uuid "2bfb439e-584f-418b-b9f8-9efe857ee4c3")
+	)
+	(no_connect
+		(at 163.83 71.12)
+		(uuid "2e614ea9-0a8b-46c7-aa68-f2e647a59a74")
+	)
+	(no_connect
 		(at 123.19 19.05)
 		(uuid "33bf8598-09a4-43ef-b215-3e4cfc716ab4")
+	)
+	(no_connect
+		(at 163.83 124.46)
+		(uuid "377174a1-6ba9-4ecd-9b94-209742f8f17f")
 	)
 	(no_connect
 		(at 110.49 19.05)
@@ -7689,52 +7753,180 @@
 		(uuid "4f08f135-d5a4-4515-869e-62d28287b5e2")
 	)
 	(no_connect
+		(at 87.63 91.44)
+		(uuid "52d873c8-03fc-4564-8e2d-91bdc6908140")
+	)
+	(no_connect
 		(at 242.57 148.59)
 		(uuid "5c9b145b-47eb-4e6c-bd19-cdb98a17d0db")
+	)
+	(no_connect
+		(at 107.95 152.4)
+		(uuid "5cf79d44-7827-47d8-b360-9d425da7970e")
 	)
 	(no_connect
 		(at 36.83 41.91)
 		(uuid "6019fabe-102b-4a5a-8bcf-c25c437e90fe")
 	)
 	(no_connect
+		(at 87.63 109.22)
+		(uuid "6062c031-852c-40df-a273-3e4404cef59c")
+	)
+	(no_connect
+		(at 120.65 152.4)
+		(uuid "643d0db0-6215-46e1-8a4a-de5d9f0c8e7e")
+	)
+	(no_connect
 		(at 36.83 34.29)
 		(uuid "6638f7f1-dfd4-403a-ab80-2ceb5732e0f4")
+	)
+	(no_connect
+		(at 163.83 88.9)
+		(uuid "664dc076-4584-4d76-9b44-293e9ce892ed")
 	)
 	(no_connect
 		(at 128.27 19.05)
 		(uuid "68a543c8-b5d6-4a57-a44b-ef85f7092635")
 	)
 	(no_connect
+		(at 123.19 152.4)
+		(uuid "68e14c87-b2f5-4951-9b76-1a99e7d0ad1f")
+	)
+	(no_connect
+		(at 163.83 114.3)
+		(uuid "70ed349b-d289-41f8-9c2e-b6db7bb89f77")
+	)
+	(no_connect
 		(at 36.83 36.83)
 		(uuid "763936f8-966f-48b3-a016-1627cfe8165c")
+	)
+	(no_connect
+		(at 151.13 152.4)
+		(uuid "79cdd0db-0733-4541-934c-570f55d77d68")
+	)
+	(no_connect
+		(at 148.59 152.4)
+		(uuid "7e697555-4e17-450f-b10e-5444f9b4f7b2")
 	)
 	(no_connect
 		(at 53.34 91.44)
 		(uuid "86833150-2dbd-4f69-a8c1-fb3b7800a70a")
 	)
 	(no_connect
+		(at 156.21 50.8)
+		(uuid "8998ad92-b680-4ecc-966a-2638c0cf0094")
+	)
+	(no_connect
+		(at 102.87 50.8)
+		(uuid "903fb8ad-ea1f-433a-bab8-3681d9503f73")
+	)
+	(no_connect
+		(at 163.83 86.36)
+		(uuid "93d9007d-10ab-4503-bcf6-642e0b1cd627")
+	)
+	(no_connect
+		(at 53.34 181.61)
+		(uuid "9710341e-bd49-433c-bad3-7316b2db4498")
+	)
+	(no_connect
+		(at 73.66 181.61)
+		(uuid "99fa6e34-ebc8-478e-8b55-f44dec230f6f")
+	)
+	(no_connect
 		(at 242.57 156.21)
 		(uuid "9a182427-f480-43bc-b9b0-462a39f94f26")
+	)
+	(no_connect
+		(at 45.72 181.61)
+		(uuid "9b2432b0-68b8-4077-a106-2ab6205b08d8")
+	)
+	(no_connect
+		(at 138.43 50.8)
+		(uuid "9c44eaf8-6f10-4074-a1f7-7b553022ece9")
+	)
+	(no_connect
+		(at 115.57 152.4)
+		(uuid "9d8cd053-692d-4425-bcd1-17aaf910f79f")
+	)
+	(no_connect
+		(at 71.12 181.61)
+		(uuid "9e450801-efbb-4dd1-85d5-780a81713013")
 	)
 	(no_connect
 		(at 120.65 19.05)
 		(uuid "a1a096d9-e9d9-4786-a24f-1f4cd33b38a6")
 	)
 	(no_connect
+		(at 135.89 50.8)
+		(uuid "a376fb44-8d8a-4213-a976-820bfe57bccc")
+	)
+	(no_connect
+		(at 120.65 50.8)
+		(uuid "a66303c2-f060-4089-b038-17989f5b5989")
+	)
+	(no_connect
 		(at 242.57 41.91)
 		(uuid "a7735dcf-5655-4f0b-aae2-bcd1ea9b31c5")
+	)
+	(no_connect
+		(at 87.63 88.9)
+		(uuid "a8d45ea0-28d1-47cf-b359-f0e48b8b7ffc")
+	)
+	(no_connect
+		(at 125.73 152.4)
+		(uuid "a903e470-349c-4226-8b95-d7d572392728")
+	)
+	(no_connect
+		(at 87.63 96.52)
+		(uuid "a908defa-ed0d-4dc8-9835-5080d9d1eb7c")
 	)
 	(no_connect
 		(at 242.57 34.29)
 		(uuid "aaf4dfdd-6d1b-42b8-b1ec-ac21952eba67")
 	)
 	(no_connect
+		(at 100.33 50.8)
+		(uuid "b6515ab5-6ca3-4bdb-815e-aae60648cf36")
+	)
+	(no_connect
+		(at 55.88 181.61)
+		(uuid "c0681e42-d99c-4f53-8065-7eec33370563")
+	)
+	(no_connect
+		(at 113.03 152.4)
+		(uuid "c3c9f70a-1c9f-4be6-95f4-6b3a9b9ba228")
+	)
+	(no_connect
+		(at 125.73 50.8)
+		(uuid "c8234310-ae8d-4fb1-bfb9-da9de7495f5c")
+	)
+	(no_connect
 		(at 125.73 19.05)
 		(uuid "c9c9835e-9652-4ad5-957f-5d0baaa5d597")
 	)
 	(no_connect
+		(at 87.63 78.74)
+		(uuid "cb3a02f0-0ec5-4a26-b23d-cd922e10d7c2")
+	)
+	(no_connect
+		(at 163.83 73.66)
+		(uuid "cb8fb2de-2d3d-4618-b91b-4b7ce7676991")
+	)
+	(no_connect
 		(at 242.57 153.67)
 		(uuid "ce0b91de-fcb3-478a-9b5e-834670cf44d6")
+	)
+	(no_connect
+		(at 118.11 152.4)
+		(uuid "d0215135-b4ec-4326-9712-3166fec859c4")
+	)
+	(no_connect
+		(at 163.83 93.98)
+		(uuid "d20e556a-7c08-4bc6-99fa-9204e1ab595b")
+	)
+	(no_connect
+		(at 146.05 50.8)
+		(uuid "d26aa7df-a2ea-4d08-b3de-d11efbf84da0")
 	)
 	(no_connect
 		(at 242.57 36.83)
@@ -7745,6 +7937,22 @@
 		(uuid "d7d24d02-6410-482b-8c40-2ae910001cb7")
 	)
 	(no_connect
+		(at 110.49 152.4)
+		(uuid "e05da062-6cf6-48d3-b753-9d9a31e04f90")
+	)
+	(no_connect
+		(at 58.42 181.61)
+		(uuid "e4a545eb-af56-47c2-84d2-8c1eb549b202")
+	)
+	(no_connect
+		(at 87.63 86.36)
+		(uuid "e4c94427-33d6-4d11-a61f-88e6ffbed6f5")
+	)
+	(no_connect
+		(at 48.26 181.61)
+		(uuid "e6f64256-2e91-4e01-9abc-cdfb91a82dec")
+	)
+	(no_connect
 		(at 107.95 19.05)
 		(uuid "ea939916-3207-4b61-98f6-06b4981671a4")
 	)
@@ -7753,8 +7961,24 @@
 		(uuid "eba3cb73-68d4-4373-a76d-8a7631111354")
 	)
 	(no_connect
+		(at 43.18 181.61)
+		(uuid "f0b659e4-259e-4e92-8739-c600a6c6476e")
+	)
+	(no_connect
+		(at 163.83 68.58)
+		(uuid "f656debc-6de5-4e9c-a419-0b194288f907")
+	)
+	(no_connect
+		(at 87.63 81.28)
+		(uuid "f6e6ebe9-1546-4d62-8157-30e3067e22da")
+	)
+	(no_connect
 		(at 115.57 19.05)
 		(uuid "f94a407f-8a4c-4cf4-a86b-5acc94d11b30")
+	)
+	(no_connect
+		(at 163.83 129.54)
+		(uuid "fcc4baa4-ba89-4144-b105-ef0f38e76ba8")
 	)
 	(wire
 		(pts
@@ -7765,16 +7989,6 @@
 			(type default)
 		)
 		(uuid "003dbb3d-2ce6-4c54-9446-ec3e94694854")
-	)
-	(wire
-		(pts
-			(xy 181.61 91.44) (xy 184.15 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0172804b-0284-4930-89b8-1035e2ff3834")
 	)
 	(wire
 		(pts
@@ -8768,6 +8982,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 91.44) (xy 184.15 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f81da8c5-bac1-46d3-879b-522fece415d7")
+	)
+	(wire
+		(pts
 			(xy 240.03 39.37) (xy 242.57 39.37)
 		)
 		(stroke
@@ -9187,7 +9411,7 @@
 		(uuid "6df9e343-35f9-4ce5-916b-d64244499e5a")
 	)
 	(label "LED1"
-		(at 130.81 50.8 90)
+		(at 128.27 50.8 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9617,7 +9841,7 @@
 		(uuid "f2254a36-6ae3-47b7-bea0-4db23f24fc81")
 	)
 	(label "LED2"
-		(at 128.27 50.8 90)
+		(at 130.81 50.8 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10546,17 +10770,15 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 181.61 91.44 90)
-		(mirror x)
+		(at 217.17 91.44 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "16bd9cc9-0ef1-4424-a2c3-b3541940048d")
 		(property "Reference" "C10"
-			(at 173.99 97.79 0)
+			(at 224.79 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10564,7 +10786,7 @@
 			)
 		)
 		(property "Value" "GCM1885C2A200JA16D"
-			(at 176.53 97.79 0)
+			(at 222.25 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10572,7 +10794,7 @@
 			)
 		)
 		(property "Footprint" "sb-cdh:GCM188"
-			(at 277.8 100.33 0)
+			(at 120.98 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10582,7 +10804,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 377.8 100.33 0)
+			(at 20.98 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10592,7 +10814,7 @@
 			)
 		)
 		(property "Description" "MLCC, 0603"
-			(at 181.61 91.44 0)
+			(at 217.17 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10601,7 +10823,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 577.8 100.33 0)
+			(at -179.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10611,7 +10833,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Murata Electronics"
-			(at 677.8 100.33 0)
+			(at -279.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10621,7 +10843,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 777.8 100.33 0)
+			(at -379.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10631,7 +10853,7 @@
 			)
 		)
 		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 877.8 100.33 0)
+			(at -479.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10641,7 +10863,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 977.8 100.33 0)
+			(at -579.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10651,7 +10873,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 1077.8 100.33 0)
+			(at -679.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10661,7 +10883,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 1177.8 100.33 0)
+			(at -779.02 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10902,7 +11124,8 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 217.17 91.44 270)
+		(at 181.61 91.44 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10910,7 +11133,7 @@
 		(dnp no)
 		(uuid "282457f3-dd2c-4e13-9bde-469122c42020")
 		(property "Reference" "C11"
-			(at 224.79 97.79 0)
+			(at 173.99 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10918,7 +11141,7 @@
 			)
 		)
 		(property "Value" "GCM1885C2A200JA16D"
-			(at 222.25 97.79 0)
+			(at 176.53 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10926,7 +11149,7 @@
 			)
 		)
 		(property "Footprint" "sb-cdh:GCM188"
-			(at 120.98 100.33 0)
+			(at 277.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10936,7 +11159,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 20.98 100.33 0)
+			(at 377.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10946,7 +11169,7 @@
 			)
 		)
 		(property "Description" "MLCC, 0603"
-			(at 217.17 91.44 0)
+			(at 181.61 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10955,7 +11178,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at -179.02 100.33 0)
+			(at 577.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10965,7 +11188,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Murata Electronics"
-			(at -279.02 100.33 0)
+			(at 677.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10975,7 +11198,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at -379.02 100.33 0)
+			(at 777.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10985,7 +11208,7 @@
 			)
 		)
 		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at -479.02 100.33 0)
+			(at 877.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10995,7 +11218,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at -579.02 100.33 0)
+			(at 977.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11005,7 +11228,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at -679.02 100.33 0)
+			(at 1077.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11015,7 +11238,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at -779.02 100.33 0)
+			(at 1177.8 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14787,17 +15010,15 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 186.69 120.65 90)
-		(mirror x)
+		(at 212.09 120.65 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8649a32e-fa22-43a9-a09e-78dbc46c4e8e")
 		(property "Reference" "C12"
-			(at 179.07 127 0)
+			(at 219.71 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14805,7 +15026,7 @@
 			)
 		)
 		(property "Value" "GCM1885C2A200JA16D"
-			(at 181.61 127 0)
+			(at 217.17 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14813,7 +15034,7 @@
 			)
 		)
 		(property "Footprint" "sb-cdh:GCM188"
-			(at 282.88 129.54 0)
+			(at 115.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14823,7 +15044,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 382.88 129.54 0)
+			(at 15.9 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14833,7 +15054,7 @@
 			)
 		)
 		(property "Description" "MLCC, 0603"
-			(at 186.69 120.65 0)
+			(at 212.09 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14842,7 +15063,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at 582.88 129.54 0)
+			(at -184.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14852,7 +15073,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Murata Electronics"
-			(at 682.88 129.54 0)
+			(at -284.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14862,7 +15083,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at 782.88 129.54 0)
+			(at -384.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14872,7 +15093,7 @@
 			)
 		)
 		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at 882.88 129.54 0)
+			(at -484.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14882,7 +15103,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at 982.88 129.54 0)
+			(at -584.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14892,7 +15113,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 1082.88 129.54 0)
+			(at -684.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14902,7 +15123,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 1182.88 129.54 0)
+			(at -784.1 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18045,7 +18266,8 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:GCM1885C2A200JA16D")
-		(at 212.09 120.65 270)
+		(at 186.69 120.65 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18053,7 +18275,7 @@
 		(dnp no)
 		(uuid "e12be220-7951-4d20-83c8-5f3587250756")
 		(property "Reference" "C13"
-			(at 219.71 127 0)
+			(at 179.07 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18061,7 +18283,7 @@
 			)
 		)
 		(property "Value" "GCM1885C2A200JA16D"
-			(at 217.17 127 0)
+			(at 181.61 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18069,7 +18291,7 @@
 			)
 		)
 		(property "Footprint" "sb-cdh:GCM188"
-			(at 115.9 129.54 0)
+			(at 282.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18079,7 +18301,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM1885C2A200JA16-01A.pdf"
-			(at 15.9 129.54 0)
+			(at 382.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18089,7 +18311,7 @@
 			)
 		)
 		(property "Description" "MLCC, 0603"
-			(at 212.09 120.65 0)
+			(at 186.69 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18098,7 +18320,7 @@
 			)
 		)
 		(property "Height" "0.9"
-			(at -184.1 129.54 0)
+			(at 582.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18108,7 +18330,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Murata Electronics"
-			(at -284.1 129.54 0)
+			(at 682.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18118,7 +18340,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "GCM1885C2A200JA16D"
-			(at -384.1 129.54 0)
+			(at 782.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18128,7 +18350,7 @@
 			)
 		)
 		(property "Mouser Part Number" "81-GCM1885C2A200JA6D"
-			(at -484.1 129.54 0)
+			(at 882.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18138,7 +18360,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=81-GCM1885C2A200JA6D"
-			(at -584.1 129.54 0)
+			(at 982.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18148,7 +18370,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at -684.1 129.54 0)
+			(at 1082.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18158,7 +18380,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at -784.1 129.54 0)
+			(at 1182.88 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -63,8 +63,8 @@
 	)
 	(attr smd)
 	(fp_circle
-		(center -3.1 -2.5)
-		(end -3 -2.5)
+		(center -3.1 -2)
+		(end -3 -2)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -194,8 +194,8 @@
 		(uuid "ac392ef8-1782-4d62-a73c-5192bd9ed86d")
 	)
 	(fp_circle
-		(center -3.1 -2.5)
-		(end -3 -2.5)
+		(center -3.1 -2)
+		(end -3 -2)
 		(stroke
 			(width 0.2)
 			(type solid)
