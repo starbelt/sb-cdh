@@ -63,8 +63,8 @@
 	)
 	(attr smd)
 	(fp_circle
-		(center -3.1 -2)
-		(end -3 -2)
+		(center -3.6 -2.1)
+		(end -3.5 -2.1)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -194,8 +194,8 @@
 		(uuid "ac392ef8-1782-4d62-a73c-5192bd9ed86d")
 	)
 	(fp_circle
-		(center -3.1 -2)
-		(end -3 -2)
+		(center -3.6 -2.1)
+		(end -3.5 -2.1)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -228,13 +228,6 @@
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
 		(uuid "172c5fb4-6541-40d8-b437-176ea7f432f4")
-	)
-	(pad "" np_thru_hole circle
-		(at 3 0)
-		(size 0.63 0.63)
-		(drill 0.63)
-		(layers "*.Cu" "*.Mask")
-		(uuid "e67fdb8f-4b35-48e9-90b0-de86e7b9d380")
 	)
 	(pad "1" smd rect
 		(at -3.1 -1.1)
