@@ -65,26 +65,6 @@
 		)
 	)
 	(attr smd)
-	(fp_line
-		(start -5.93 1.525)
-		(end -5.93 -1.525)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "2ef01930-4e64-4898-aed5-e1856e768cdc")
-	)
-	(fp_line
-		(start 5.93 -1.525)
-		(end 5.93 1.525)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6334b86e-c30f-4d07-bda7-44db1e504e64")
-	)
 	(fp_circle
 		(center 5.11 2.615)
 		(end 5.11 2.665)
@@ -294,5 +274,16 @@
 		(size 0.74 1.47)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "67b65226-c9b1-49a8-97af-45416600eeb5")
+	)
+	(model "../3d-models/CLP-109-02-L-D-P-TR.stp"
+		(offset
+			(xyz 0 0 0.15)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
 	)
 )

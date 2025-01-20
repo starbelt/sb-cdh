@@ -66,16 +66,6 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -1.6 -0.2)
-		(end -1.6 0.2)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "d375e1c7-f979-4f3c-b238-6274fd5bf44e")
-	)
-	(fp_line
 		(start -1.2 1.8)
 		(end -1.2 1.8)
 		(stroke
@@ -94,36 +84,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "417a13b0-f78d-4e1f-84a8-0299be766359")
-	)
-	(fp_line
-		(start -0.3 -1.25)
-		(end 0.3 -1.25)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "11490c3f-a60a-43bc-9cac-f9576a65ecfe")
-	)
-	(fp_line
-		(start -0.3 1.25)
-		(end 0.3 1.25)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "bd116ee6-9233-4dfc-ab0f-6989c30a49b7")
-	)
-	(fp_line
-		(start 1.6 -0.2)
-		(end 1.6 0.2)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "54f1bbf4-728c-463e-a1e9-59b057ad1c71")
 	)
 	(fp_arc
 		(start -1.2 1.8)

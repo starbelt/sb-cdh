@@ -9880,7 +9880,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 67.31 5.41 0)
 			(effects
 				(font
@@ -10086,7 +10086,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PTS810SJK250SMTRLFS"
+		(property "Footprint" "sb-cdh:PTS810SJK250SMTRLFS"
 			(at 148.59 280.34 0)
 			(effects
 				(font
@@ -10364,7 +10364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 201.93 201.6 0)
 			(effects
 				(font
@@ -10571,7 +10571,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GCM188"
+		(property "Footprint" "sb-cdh:GCM188"
 			(at 277.8 100.33 0)
 			(effects
 				(font
@@ -10711,7 +10711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT95P280X145-5N"
+		(property "Footprint" "sb-cdh:SOT95P280X145-5N"
 			(at 59.69 149.53 0)
 			(effects
 				(font
@@ -10925,7 +10925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GCM188"
+		(property "Footprint" "sb-cdh:GCM188"
 			(at 120.98 100.33 0)
 			(effects
 				(font
@@ -11064,7 +11064,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LEDM1620X150N"
+		(property "Footprint" "sb-cdh:LEDM1620X150N"
 			(at 64.77 -61.9 0)
 			(effects
 				(font
@@ -11204,7 +11204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 142.24 139.37 0)
 			(effects
 				(font
@@ -11344,7 +11344,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P790X216-8N"
+		(property "Footprint" "sb-cdh:SOIC127P790X216-8N"
 			(at 224.79 140.64 0)
 			(effects
 				(font
@@ -11635,7 +11635,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LEDM1620X150N"
+		(property "Footprint" "sb-cdh:LEDM1620X150N"
 			(at 64.77 117.78 0)
 			(effects
 				(font
@@ -11775,7 +11775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-116-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-116-XX-Y-S"
 			(at 135.56 198.12 0)
 			(effects
 				(font
@@ -12023,7 +12023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOD3716X135N"
+		(property "Footprint" "sb-cdh:SOD3716X135N"
 			(at 68.58 -36.5 0)
 			(effects
 				(font
@@ -12295,7 +12295,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 58.42 -64.44 0)
 			(effects
 				(font
@@ -12435,7 +12435,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 67.31 185.09 0)
 			(effects
 				(font
@@ -12971,7 +12971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-104-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-104-XX-Y-S"
 			(at 20.32 -53.01 0)
 			(effects
 				(font
@@ -13183,7 +13183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 139.7 98.12 0)
 			(effects
 				(font
@@ -13323,7 +13323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DX07S016JA1R1500:JAE_DX07S016JA1R1500"
+		(property "Footprint" "sb-cdh:JAE_DX07S016JA1R1500"
 			(at 38.1 93.98 0)
 			(effects
 				(font
@@ -13559,7 +13559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 76.53 41.91 0)
 			(effects
 				(font
@@ -13699,7 +13699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 201.93 172.39 0)
 			(effects
 				(font
@@ -14036,7 +14036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT96P240X110-3N"
+		(property "Footprint" "sb-cdh:SOT96P240X110-3N"
 			(at 205.74 254.94 0)
 			(effects
 				(font
@@ -14245,7 +14245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFP50P1600X1600X160-100N"
+		(property "Footprint" "sb-cdh:QFP50P1600X1600X160-100N"
 			(at 91.44 49.86 0)
 			(effects
 				(font
@@ -14812,7 +14812,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GCM188"
+		(property "Footprint" "sb-cdh:GCM188"
 			(at 282.88 129.54 0)
 			(effects
 				(font
@@ -15150,7 +15150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 44.78 168.91 0)
 			(effects
 				(font
@@ -15356,7 +15356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPPC5660X400N"
+		(property "Footprint" "sb-cdh:CAPPC5660X400N"
 			(at 218.44 256.21 0)
 			(effects
 				(font
@@ -15496,7 +15496,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 86.36 139.37 0)
 			(effects
 				(font
@@ -15636,7 +15636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 132.41 31.75 0)
 			(effects
 				(font
@@ -15841,7 +15841,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-104-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-104-XX-Y-S"
 			(at 259.08 243.51 0)
 			(effects
 				(font
@@ -16053,7 +16053,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-116-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-116-XX-Y-S"
 			(at 192.71 35.56 0)
 			(effects
 				(font
@@ -16237,7 +16237,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RESC1608X50N"
+		(property "Footprint" "sb-cdh:RESC1608X50N"
 			(at 193.98 166.37 0)
 			(effects
 				(font
@@ -16377,7 +16377,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT96P240X110-3N"
+		(property "Footprint" "sb-cdh:SOT96P240X110-3N"
 			(at 150.8 144.78 0)
 			(effects
 				(font
@@ -16519,7 +16519,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 62.56 161.29 0)
 			(effects
 				(font
@@ -16792,7 +16792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-104-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-104-XX-Y-S"
 			(at 259.08 -53.01 0)
 			(effects
 				(font
@@ -16939,7 +16939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CES-104-XX-Y-S"
+		(property "Footprint" "sb-cdh:CES-104-XX-Y-S"
 			(at 20.32 243.51 0)
 			(effects
 				(font
@@ -17085,7 +17085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ABM8AIG25000MHZ122ZT3"
+		(property "Footprint" "sb-cdh:ABM8AIG25000MHZ122ZT3"
 			(at 210.82 183.82 0)
 			(effects
 				(font
@@ -17233,7 +17233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GRT188"
+		(property "Footprint" "sb-cdh:GRT188"
 			(at -31.42 157.48 0)
 			(effects
 				(font
@@ -17439,7 +17439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X50N"
+		(property "Footprint" "sb-cdh:RESC1608X50N"
 			(at 282.88 156.21 0)
 			(effects
 				(font
@@ -17713,7 +17713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "sb-cdh:SB_Stack_Mounting_Holes"
 			(at 22.86 189.23 0)
 			(effects
 				(font
@@ -17787,7 +17787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ABS07AIG"
+		(property "Footprint" "sb-cdh:ABS07AIG"
 			(at 203.2 216.84 0)
 			(effects
 				(font
@@ -17929,7 +17929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
+		(property "Footprint" "sb-cdh:CAPC1608X90N"
 			(at 183.82 138.43 0)
 			(effects
 				(font
@@ -18068,7 +18068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GCM188"
+		(property "Footprint" "sb-cdh:GCM188"
 			(at 115.9 129.54 0)
 			(effects
 				(font
@@ -18274,7 +18274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESC1608X55N"
+		(property "Footprint" "sb-cdh:RESC1608X55N"
 			(at 58.42 120.32 0)
 			(effects
 				(font
@@ -18678,7 +18678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CLP-109-02-XXX-D-P-TR"
+		(property "Footprint" "sb-cdh:CLP-109-02-XXX-D-P-TR"
 			(at 255.27 10.49 0)
 			(effects
 				(font

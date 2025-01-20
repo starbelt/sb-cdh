@@ -15,7 +15,7 @@
 		)
 	)
 	(property "Value" "JAE_DX07S016JA1R1500"
-		(at 8.2 6.635 0)
+		(at 0 6.6 0)
 		(layer "F.Fab")
 		(uuid "477fcab9-77d0-405b-985e-75a576246701")
 		(effects
@@ -62,56 +62,6 @@
 		)
 	)
 	(attr smd)
-	(fp_line
-		(start -4.47 0.805)
-		(end -4.47 1.57)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6195941f-3027-40ea-a5b1-e4e2ca7c5c9e")
-	)
-	(fp_line
-		(start -4.47 5.05)
-		(end -4.47 4.63)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "bbeaf1cc-4dd1-4d42-b7ec-9da689b21625")
-	)
-	(fp_line
-		(start 4.47 0.805)
-		(end 4.47 1.57)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "4214b3f7-51a2-4ed9-bc3c-86d40dccf001")
-	)
-	(fp_line
-		(start 4.47 4.63)
-		(end 4.47 5.05)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "fa0d058e-d237-4418-85c8-d04acbe25a87")
-	)
-	(fp_line
-		(start 4.47 5.05)
-		(end -4.47 5.05)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "f1afde6b-fcd2-4cf5-91bc-990bdf673708")
-	)
 	(fp_circle
 		(center -3.1 -2.5)
 		(end -3 -2.5)
@@ -122,70 +72,6 @@
 		(fill none)
 		(layer "F.SilkS")
 		(uuid "ca851d16-8ce2-4ed1-bdf2-0eae50699009")
-	)
-	(fp_line
-		(start 2.875 -0.315)
-		(end 3.125 -0.315)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "e6f8933b-50a5-458d-a6c5-787323468045")
-	)
-	(fp_line
-		(start 3.125 0.315)
-		(end 2.875 0.315)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "66835291-37b2-4330-b7d6-c27a41e3e16c")
-	)
-	(fp_arc
-		(start 2.56 0)
-		(mid 2.652261 -0.222739)
-		(end 2.875 -0.315)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "e6a2e0e2-f9bc-4146-969d-cf6b4480072a")
-	)
-	(fp_arc
-		(start 2.875 0.315)
-		(mid 2.652261 0.222739)
-		(end 2.56 0)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "6b02b715-2fa9-4b55-bc8c-caf8dc2e0025")
-	)
-	(fp_arc
-		(start 3.125 -0.315)
-		(mid 3.347739 -0.222739)
-		(end 3.44 0)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "33ee7fb3-b74c-40bc-94af-fa1fb8e64663")
-	)
-	(fp_arc
-		(start 3.44 0)
-		(mid 3.347739 0.222739)
-		(end 3.125 0.315)
-		(stroke
-			(width 0.01)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "b385963f-d009-455d-a5ea-ef207b3a9920")
 	)
 	(fp_line
 		(start -5.17 -2.135)
@@ -279,6 +165,16 @@
 	)
 	(fp_line
 		(start 4.47 5.05)
+		(end 4.47 5.05)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b2411c7-232f-4b9c-8671-a0466986d98b")
+	)
+	(fp_line
+		(start 4.47 5.05)
 		(end 4.47 5.55)
 		(stroke
 			(width 0.127)
@@ -286,16 +182,6 @@
 		)
 		(layer "F.Fab")
 		(uuid "225b4881-f403-4176-bd3a-0372a6bb424d")
-	)
-	(fp_line
-		(start 4.47 5.05)
-		(end 9.75 5.05)
-		(stroke
-			(width 0.127)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "6b2411c7-232f-4b9c-8671-a0466986d98b")
 	)
 	(fp_line
 		(start 4.47 5.55)
@@ -319,13 +205,13 @@
 		(uuid "0c9ff723-3115-41a3-8ece-e08e038a2a94")
 	)
 	(fp_text user "PCB EDGE"
-		(at 5.5 4.75 0)
+		(at 0 4.7 0)
 		(layer "F.Fab")
 		(uuid "985c8268-4b1e-406d-9cb3-6d7052e483a4")
 		(effects
 			(font
 				(size 0.48 0.48)
-				(thickness 0.15)
+				(thickness 0.12)
 			)
 		)
 	)

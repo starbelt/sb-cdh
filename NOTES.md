@@ -44,4 +44,87 @@ sudo apt install kicad
   "Use the entire schematic;" "Keep existing annotations;" "Sort components by X
   position;" and "Use first free number after 0."
 
+ Also from the Schematic Editor, choose `Tools > Assign Footprints...` and set
+  the footprints.
 
+* Specify footprints that cannot be set automatically:
+  `Conn_01x04 : sb-cdh:SB_Stack_Mounting_Holes`, and
+  `DX07S016JA1R1500 : sb-cdh:JAE_DX07S016JA1R1500`
+
+* Open the PCB Editor and choose `File > Page Settings...` to select "Size:
+  USLetter 8.5x11in"
+
+* Choose `File > Board Setup...` and under "Board Stackup > Physical Stackup,"
+  choose Copper layers: 4. Enter the layer information from the fabrication
+  company.
+  * F.Silkscreen: Color "White"
+  * F.Paste: No editable settings
+  * F.Mask: Thickness "0.0152 mm"; Color "Purple"
+  * F.Cu: Thickness "0.0432 mm"
+  * Dielectric 1: Type "PrePreg"; Material "FR408-HR"; Thickness "0.1999 mm"; Color "FR4 natural"
+  * In1.Cu: Thickness "0.0175 mm"
+  * Dielectric 2: Type "Core"; Material "FR408-HR"; Thickness "0.9906 mm"; Color "FR4 natural"
+  * In2.Cu: Thickness "0.0175 mm"
+  * Dielectric 3: Type "PrePreg"; Material "FR408-HR"; Thickness "0.1999 mm"; Color "FR4 natural"
+  * B.Cu: Thickness "0.0432 mm"
+  * B.Mask: Thickness "0.0152 mm"; Color "Purple"
+  * B.Paste: No editable settings
+  * B.Silkscreen: Color "White"
+
+* Under "Board Stackup > Board Editor Layers," enable F.Paste, F.Silkscreen,
+  F.Mask, F.Cu, In1.Cu, In2.Cu, B.Cu, B.Mask, B.Silkscreen, and B.Paste. All
+  other layers may be disabled. In1.Cu and In2.Cu are power planes, while F.Cu
+  and B.Cu are signal planes.
+
+* Under "Design Rules > Constraints," set the Silkscreen Minimum text height to
+  0.5 mm. Select "OK" to accept the updated Board Setup settings.
+
+* Add the PCB outline with graphic lines.
+
+**Graphic Lines for PCB Edge**
+
+Create the following in the Edge.Cuts layer:
+* Start: (122.54, 80); End: (160.46, 80)
+* Start: (122.54,123); End: (160.46,123)
+* Start: (120, 82.54); End: (120,120.46)
+* Start: (163, 82.54); End: (163,120.46)
+
+Arcs:
+* Start: (120.00, 82.54); End: (122.54, 80.00); Arc angle: 90 degrees
+* Start: (160.46, 80.00); End: (163.00, 82.54)
+* Start: (122.54,123.00); End: (120.00,120.46)
+* Start: (163.00,120.46); End: (160.46,123.00)
+
+* From the PCB Editor, choose `Tools > Update PCB from Schematic` and choose
+  Update PCB.
+
+* Place the components, vias, and tracks.
+  * Mounting Holes: (141.5, 101.5)
+  * Top GPIO Header: (141.5, 82.45)
+  * Bot GPIO Header: (141.5, 120.55)
+  * 4 TL GPIO Header: (122.45, 88.8); 90 degrees
+  * 3 TR GPIO Header: (160.55, 88.8); 90 degrees
+  * 2 BL GPIO Header: (122.45, 114.2); -90 degrees
+  * 1 BR GPIO Header: (160.55, 114.2); -90 degrees
+
+## Generating Gerbers
+
+* Ensure that fill zones have been redrawn by running the Design Rules Checker
+* Choose File > Plot... from the PCB Editor
+  * Output directory: ../gerbers/
+  * Included Layers: F.Cu, In1.Cu, In2.Cu, B.Cu, F.Paste, B.Paste, F.Silkscreen,
+    B.Silkscreen, F.Mask, B.Mask, Edge.Cuts
+  * General Options: Plot footprint values, Plot footprint reference
+    designators, Plot footprint text, Check zone fills before plotting, Tent
+    vias
+  * Gerber Options: Generate Gerber job file, Use extended X2 format, Include
+    netlist attributes
+* Choose "Plot"
+* Choose "Generate Drill Files..."
+  * Output folder: ../gerbers/
+  * Drill File Format: Excellon, Oval Holes Drill Mode: Use alternate drill mode
+  * Map File Format: Gerber X2
+  * Dill Origin: Absolute
+  * Drill Units: Millimeters
+  * Zeros Format: Decimal format (recommended)
+* Choose "Generate Drill File"
