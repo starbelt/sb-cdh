@@ -8068,6 +8068,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 194.31) (xy 148.59 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55c5f682-66f8-4963-aeaa-7a4960aa6acd")
+	)
+	(wire
+		(pts
 			(xy 153.67 50.8) (xy 153.67 43.18)
 		)
 		(stroke
@@ -8438,6 +8448,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 179.07) (xy 40.64 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5a0adcc-ee31-4e99-9761-4ce186c5089c")
+	)
+	(wire
+		(pts
 			(xy 173.99 104.14) (xy 173.99 110.49)
 		)
 		(stroke
@@ -8518,6 +8538,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 179.07) (xy 40.64 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c884b9c4-0387-4218-b540-5c37b62398e3")
+	)
+	(wire
+		(pts
 			(xy 135.89 19.05) (xy 135.89 16.51)
 		)
 		(stroke
@@ -8525,6 +8555,16 @@
 			(type default)
 		)
 		(uuid "cca7fe41-d9a9-4e0b-bc31-312eeae087e2")
+	)
+	(wire
+		(pts
+			(xy 83.82 179.07) (xy 78.74 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd069cfb-0cb7-43bf-8f54-24c7f3736eac")
 	)
 	(wire
 		(pts
@@ -8645,6 +8685,16 @@
 			(type default)
 		)
 		(uuid "e889fbb9-2c3f-4dba-a0f4-9b8bd148ea1b")
+	)
+	(wire
+		(pts
+			(xy 78.74 179.07) (xy 78.74 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaac7f0e-2989-44d7-b840-378a40f70e2f")
 	)
 	(wire
 		(pts
@@ -8886,6 +8936,16 @@
 		)
 		(uuid "1a56b951-cf43-414b-9955-64efbf5d2c4d")
 	)
+	(label "COMEN"
+		(at 87.63 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2496d7d9-fea7-4cbc-9fc9-00cfc80866d3")
+	)
 	(label "SDA2"
 		(at 87.63 73.66 180)
 		(effects
@@ -8895,6 +8955,16 @@
 			(justify right bottom)
 		)
 		(uuid "24b8b250-0bb0-4880-b822-af27c7010fe8")
+	)
+	(label "NRST"
+		(at 121.92 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24def2c8-4322-41d3-9665-e3ecb2a146d1")
 	)
 	(label "QS_BK1_NCS"
 		(at 115.57 50.8 90)
@@ -8915,6 +8985,16 @@
 			(justify left bottom)
 		)
 		(uuid "260cfc1a-aa95-40d2-be7b-02f1928916d3")
+	)
+	(label "PLDEN"
+		(at 63.5 181.61 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "264cba5e-7152-4e76-8e9e-b6af07b007a5")
 	)
 	(label "D2"
 		(at 259.08 102.87 0)
@@ -9046,6 +9126,16 @@
 		)
 		(uuid "5d908355-49f8-493b-be53-bc875d813ea7")
 	)
+	(label "LED2"
+		(at 44.45 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e0c37d9-a04b-428b-9326-0e6898277b94")
+	)
 	(label "QS_BK1_IO0"
 		(at 228.6 53.34 0)
 		(effects
@@ -9096,6 +9186,16 @@
 		)
 		(uuid "6df9e343-35f9-4ce5-916b-d64244499e5a")
 	)
+	(label "LED1"
+		(at 130.81 50.8 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f8e43b7-f69f-4ea1-81be-26951740e965")
+	)
 	(label "SWCLK"
 		(at 36.83 156.21 0)
 		(effects
@@ -9105,6 +9205,16 @@
 			(justify left bottom)
 		)
 		(uuid "700c5864-c7fe-43bf-bef2-9add7779fa5d")
+	)
+	(label "LED1"
+		(at 44.45 24.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7b70e52c-ec3b-4e77-bc44-360e77290be9")
 	)
 	(label "D9"
 		(at 105.41 152.4 270)
@@ -9116,6 +9226,16 @@
 		)
 		(uuid "7c08f326-1d04-449f-a4d4-2d7cb35646b0")
 	)
+	(label "PLDEN"
+		(at 87.63 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e5d7fb1-f064-4cd8-8b0a-a10863959edd")
+	)
 	(label "3V3"
 		(at 236.22 85.09 180)
 		(effects
@@ -9125,6 +9245,16 @@
 			(justify right bottom)
 		)
 		(uuid "7f4a2d97-c454-45c8-8c78-354aa245f541")
+	)
+	(label "NRST"
+		(at 130.81 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "828355f7-ef53-4c79-aae8-f6918d0f4711")
 	)
 	(label "D9"
 		(at 236.22 95.25 180)
@@ -9246,6 +9376,16 @@
 		)
 		(uuid "a8e33763-2848-408d-8734-9944c43cb758")
 	)
+	(label "NRST"
+		(at 152.4 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "acd4b0a1-2f58-4193-ade8-41a250e2af59")
+	)
 	(label "VSYNC"
 		(at 236.22 90.17 180)
 		(effects
@@ -9335,6 +9475,16 @@
 			(justify right bottom)
 		)
 		(uuid "c8698d93-d0bf-48e7-a964-e31eb9da9741")
+	)
+	(label "COMEN"
+		(at 60.96 181.61 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca39205c-8c55-4eac-ae0f-2fcc665baab5")
 	)
 	(label "VSYNC"
 		(at 138.43 152.4 270)
@@ -9465,6 +9615,16 @@
 			(justify right bottom)
 		)
 		(uuid "f2254a36-6ae3-47b7-bea0-4db23f24fc81")
+	)
+	(label "LED2"
+		(at 128.27 50.8 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f84b2d71-bb78-4db7-9dfe-18956536c94a")
 	)
 	(label "D4"
 		(at 259.08 100.33 0)
@@ -10881,7 +11041,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:SML-D12P8WT86C")
-		(at 119.38 191.77 180)
+		(at 77.47 31.75 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10889,7 +11049,7 @@
 		(dnp no)
 		(uuid "295a8c73-4062-4260-bfc0-b217259561eb")
 		(property "Reference" "LED2"
-			(at 111.76 201.93 0)
+			(at 69.85 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10897,7 +11057,7 @@
 			)
 		)
 		(property "Value" "SML-D12P8WT86C"
-			(at 111.76 199.39 0)
+			(at 69.85 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10905,7 +11065,7 @@
 			)
 		)
 		(property "Footprint" "LEDM1620X150N"
-			(at 106.68 98.12 0)
+			(at 64.77 -61.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10915,7 +11075,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-39/8731.pdf"
-			(at 106.68 -1.88 0)
+			(at 64.77 -161.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10925,7 +11085,7 @@
 			)
 		)
 		(property "Description" "ROHM - SML-D12P8WT86C - LED, AEC-Q101, GREEN, 6.3MCD, SMD, 0603"
-			(at 119.38 191.77 0)
+			(at 77.47 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10934,7 +11094,7 @@
 			)
 		)
 		(property "Height" "1.5"
-			(at 106.68 -201.88 0)
+			(at 64.77 -361.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10944,7 +11104,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "ROHM Semiconductor"
-			(at 106.68 -301.88 0)
+			(at 64.77 -461.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10954,7 +11114,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SML-D12P8WT86C"
-			(at 106.68 -401.88 0)
+			(at 64.77 -561.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10964,7 +11124,7 @@
 			)
 		)
 		(property "Mouser Part Number" "755-SML-D12P8WT86C"
-			(at 106.68 -501.88 0)
+			(at 64.77 -661.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10974,7 +11134,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/SML-D12P8WT86C?qs=HXFqYaX1Q2wFepzn1zWRrg%3D%3D"
-			(at 106.68 -601.88 0)
+			(at 64.77 -761.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10984,7 +11144,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 106.68 -701.88 0)
+			(at 64.77 -861.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10994,7 +11154,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 106.68 -801.88 0)
+			(at 64.77 -961.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11450,7 +11610,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:SML-D12P8WT86C")
-		(at 119.38 181.61 0)
+		(at 77.47 24.13 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11460,7 +11620,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f9c9c22-c899-463b-b252-3cf9c4086caf")
 		(property "Reference" "LED1"
-			(at 111.76 171.45 0)
+			(at 69.85 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11468,7 +11628,7 @@
 			)
 		)
 		(property "Value" "SML-D12P8WT86C"
-			(at 111.76 173.99 0)
+			(at 69.85 16.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11476,7 +11636,7 @@
 			)
 		)
 		(property "Footprint" "LEDM1620X150N"
-			(at 106.68 275.26 0)
+			(at 64.77 117.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11486,7 +11646,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-39/8731.pdf"
-			(at 106.68 375.26 0)
+			(at 64.77 217.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11496,7 +11656,7 @@
 			)
 		)
 		(property "Description" "ROHM - SML-D12P8WT86C - LED, AEC-Q101, GREEN, 6.3MCD, SMD, 0603"
-			(at 119.38 181.61 0)
+			(at 77.47 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11505,7 +11665,7 @@
 			)
 		)
 		(property "Height" "1.5"
-			(at 106.68 575.26 0)
+			(at 64.77 417.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11515,7 +11675,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "ROHM Semiconductor"
-			(at 106.68 675.26 0)
+			(at 64.77 517.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11525,7 +11685,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SML-D12P8WT86C"
-			(at 106.68 775.26 0)
+			(at 64.77 617.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11535,7 +11695,7 @@
 			)
 		)
 		(property "Mouser Part Number" "755-SML-D12P8WT86C"
-			(at 106.68 875.26 0)
+			(at 64.77 717.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11545,7 +11705,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/SML-D12P8WT86C?qs=HXFqYaX1Q2wFepzn1zWRrg%3D%3D"
-			(at 106.68 975.26 0)
+			(at 64.77 817.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11555,7 +11715,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 106.68 1075.26 0)
+			(at 64.77 917.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11565,7 +11725,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 106.68 1175.26 0)
+			(at 64.77 1017.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11591,13 +11751,13 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:CES-116-02-G-S")
-		(at 78.74 181.61 270)
+		(at 40.64 181.61 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "471ade48-2d44-45a4-bb5c-df220289a7c6")
 		(property "Reference" "J4"
 			(at 59.69 199.39 90)
@@ -11616,7 +11776,7 @@
 			)
 		)
 		(property "Footprint" "CES-116-XX-Y-S"
-			(at -16.18 198.12 0)
+			(at 135.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11626,7 +11786,7 @@
 			)
 		)
 		(property "Datasheet" "http://suddendocs.samtec.com/prints/ces-1xx-xx-x-s-xx-mkt.pdf"
-			(at -116.18 198.12 0)
+			(at 235.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11636,7 +11796,7 @@
 			)
 		)
 		(property "Description" "16 Position, .100&quot; Closed Entry Low Profile Socket Strip"
-			(at 78.74 181.61 0)
+			(at 40.64 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11645,7 +11805,7 @@
 			)
 		)
 		(property "Height" ""
-			(at -316.18 198.12 0)
+			(at 435.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11655,7 +11815,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "SAMTEC"
-			(at -416.18 198.12 0)
+			(at 535.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11665,7 +11825,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CES-116-02-G-S"
-			(at -516.18 198.12 0)
+			(at 635.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11675,7 +11835,7 @@
 			)
 		)
 		(property "Mouser Part Number" "200-CES11602GS"
-			(at -616.18 198.12 0)
+			(at 735.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11685,7 +11845,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/CES-116-02-G-S?qs=0lQeLiL1qyaUwk%252BbRriGZA%3D%3D"
-			(at -716.18 198.12 0)
+			(at 835.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11695,7 +11855,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at -816.18 198.12 0)
+			(at 935.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11705,7 +11865,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at -916.18 198.12 0)
+			(at 1035.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11766,6 +11926,72 @@
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a97e59d-e348-4c6e-a54d-6346046f7dd9")
+		(property "Reference" "#PWR036"
+			(at 152.4 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89f2eab7-9564-4482-b362-0be45971ad6a")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -12045,16 +12271,16 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:SG73S1JTTD1001F")
-		(at 83.82 191.77 0)
+		(at 44.45 31.75 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4e471058-7e60-4716-aea4-6598b52c5e33")
 		(property "Reference" "R6"
-			(at 92.71 185.42 0)
+			(at 53.34 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12062,7 +12288,7 @@
 			)
 		)
 		(property "Value" "SG73S1JTTD1001F"
-			(at 92.71 187.96 0)
+			(at 53.34 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12070,7 +12296,7 @@
 			)
 		)
 		(property "Footprint" "RESC1608X55N"
-			(at 97.79 287.96 0)
+			(at 58.42 -64.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12080,7 +12306,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
-			(at 97.79 387.96 0)
+			(at 58.42 -164.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12090,7 +12316,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 0.33W 1Kohm 1% AEC-Q200"
-			(at 83.82 191.77 0)
+			(at 44.45 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12099,7 +12325,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 97.79 587.96 0)
+			(at 58.42 -364.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12109,7 +12335,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "KOA Speer"
-			(at 97.79 687.96 0)
+			(at 58.42 -464.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12119,7 +12345,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SG73S1JTTD1001F"
-			(at 97.79 787.96 0)
+			(at 58.42 -564.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12129,7 +12355,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 97.79 887.96 0)
+			(at 58.42 -664.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12139,7 +12365,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 97.79 987.96 0)
+			(at 58.42 -764.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12149,7 +12375,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 97.79 1087.96 0)
+			(at 58.42 -864.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12159,7 +12385,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 97.79 1187.96 0)
+			(at 58.42 -964.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12318,6 +12544,138 @@
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51999fd9-c50e-486e-bcea-7cec552d61d7")
+		(property "Reference" "#PWR042"
+			(at 83.82 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 83.82 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6418c52f-3a08-491c-9106-fcbffbc5904b")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "535e9cea-0fa3-433e-ba73-2d67f013015b")
+		(property "Reference" "#PWR037"
+			(at 121.92 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b1f760f-3d65-4872-acb2-c3bb8de6764c")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -12516,6 +12874,72 @@
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 77.47 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "61bebb74-4fdf-4604-9c2d-287aa538f7f7")
+		(property "Reference" "#PWR039"
+			(at 77.47 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.47 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 77.47 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d3886259-7dd5-4985-8871-764c5d182685")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -13391,6 +13815,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 77.47 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6fbc181e-9b31-49eb-8d9d-3c4a41ad41a8")
+		(property "Reference" "#PWR040"
+			(at 77.47 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.47 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 77.47 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dcceb073-13d8-41e9-9424-226124eb7b81")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 82.55 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14158,6 +14648,138 @@
 			(project ""
 				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
 					(reference "IC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ec9680a-639a-484f-ba0e-405a706cb137")
+		(property "Reference" "#PWR041"
+			(at 35.56 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b31505dd-1a6d-49ec-973f-d5e861ac7e93")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 194.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "823a67c0-7ce0-4c60-bab6-938cab33ca30")
+		(property "Reference" "#PWR038"
+			(at 148.59 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33a7948e-91a9-46bf-b5d8-0affe1cb1fa4")
+		)
+		(instances
+			(project "sb-cdh"
+				(path "/c966acfe-220f-43d0-8cfe-96d860fbaac6"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -17628,7 +18250,7 @@
 	)
 	(symbol
 		(lib_id "sb-cdh:SG73S1JTTD1001F")
-		(at 83.82 181.61 0)
+		(at 44.45 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17637,7 +18259,7 @@
 		(fields_autoplaced yes)
 		(uuid "e3cb9cd9-c244-4f1e-b0fd-166b44b72e92")
 		(property "Reference" "R5"
-			(at 92.71 175.26 0)
+			(at 53.34 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17645,7 +18267,7 @@
 			)
 		)
 		(property "Value" "SG73S1JTTD1001F"
-			(at 92.71 177.8 0)
+			(at 53.34 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17653,7 +18275,7 @@
 			)
 		)
 		(property "Footprint" "RESC1608X55N"
-			(at 97.79 277.8 0)
+			(at 58.42 120.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17663,7 +18285,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.koaspeer.com/pdfs/SG73S.pdf"
-			(at 97.79 377.8 0)
+			(at 58.42 220.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17673,7 +18295,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistors - SMD 0.33W 1Kohm 1% AEC-Q200"
-			(at 83.82 181.61 0)
+			(at 44.45 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17682,7 +18304,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 97.79 577.8 0)
+			(at 58.42 420.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17692,7 +18314,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "KOA Speer"
-			(at 97.79 677.8 0)
+			(at 58.42 520.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17702,7 +18324,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SG73S1JTTD1001F"
-			(at 97.79 777.8 0)
+			(at 58.42 620.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17712,7 +18334,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 97.79 877.8 0)
+			(at 58.42 720.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17722,7 +18344,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 97.79 977.8 0)
+			(at 58.42 820.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17732,7 +18354,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 97.79 1077.8 0)
+			(at 58.42 920.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17742,7 +18364,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 97.79 1177.8 0)
+			(at 58.42 1020.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
