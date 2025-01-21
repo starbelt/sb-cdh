@@ -127,9 +127,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "../gerbers/")
 		)
 	)
 	(net 0 "")
@@ -14092,6 +14092,19 @@
 		(layer "Edge.Cuts")
 		(uuid "e5d7bfbe-607c-4149-b282-3db2da2c1ebc")
 	)
+	(gr_text "STARBELT"
+		(at 150.2 91.8 0)
+		(layer "F.SilkS")
+		(uuid "065d6f09-a823-43dd-b9b6-2c671add30c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "D6"
 		(at 161.9 103.15 0)
 		(layer "F.SilkS")
@@ -14261,6 +14274,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "CDH"
+		(at 150.2 93.6 0)
+		(layer "F.SilkS")
+		(uuid "57ab7246-4a45-4999-a615-8860f283f8f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "RT"
 		(at 155.4 106.95 0)
 		(layer "F.SilkS")
@@ -14386,6 +14412,19 @@
 			(font
 				(size 0.5 0.5)
 				(thickness 0.1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "0.1.0"
+		(at 154.4 93.6 0)
+		(layer "F.SilkS")
+		(uuid "b92e9a54-9c73-4325-be8f-63544adbc9c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
 				(bold yes)
 			)
 			(justify left bottom)
