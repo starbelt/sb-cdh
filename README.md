@@ -17,10 +17,3 @@ Command and data handling (CDH) printed circuit board (PCB)
 * [NOTES.md](NOTES.md): Step-by-step instructions for setting up KiCad,
   designing the board, and exporting Gerber files for manufacture
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

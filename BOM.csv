@@ -1,23 +1,23 @@
-label,count,id,mouser,url,description
-IC1,1,STM32L496VGT3,511-STM32L496VGT3,https://componentsearchengine.com/part-view/STM32L496VGT3/STMicroelectronics,ARM Cortex M4; 32 bit; 80 MHz; 1 MB program memory; 320 kB data RAM; 12 bit ADC; 83 I/O; 1.71 V to 3.6 V; -40 C to +125 C
-C1,1,GRT188C71C475KE13D,81-GRT188C71C475KE13,https://componentsearchengine.com/part-view/GRT188C71C475KE13D/Murata%20Electronics,4.7 uF +/- 10 %; 16 VDC; X7S; 1608 mm; AEC-Q200; -55 - +125 C
-C2; C3; C4; C5; C6; C7; C8; C9,8,0603YC104K4T2A,581-0603YC104K4,https://componentsearchengine.com/part-view/0603YC104K4T2A/Kyocera%20AVX,0.1 uF (100 nF) +/- 10 %; 16 VDC; X7R; 1608 mm; AEC-Q200; -55 - +125 C
-Y1,1,ABM8AIG-16.000MHz-12-2Z-T,815-ABM8AIG16122ZT,https://componentsearchengine.com/part-view/ABM8AIG-16.000MHZ-12-2Z-T/ABRACON,16 MHz; 12 pF; 20 PPM tolerance; 50 PPM frequency stability; 10 uW drive level; AEC-Q200; -40 - +125 C
-Y2,1,ABS07AIG-32.768KHZ-T,815-S07AIG-32.768T,https://componentsearchengine.com/part-view/ABS07AIG-32.768KHZ-T/ABRACON,32.768 kHz; 12.5 pF; 20 PPM tolerance; 100 nW drive level; AEC-Q200; -40 - +125 C
-C10; C11; C12; C13,4,GCM1885C2A200JA16D,81-GCM1885C2A200JA6D,https://componentsearchengine.com/part-view/GCM1885C2A200JA16D/Murata%20Electronics,20 pF +/- 5 %; 100 VDC; C0G (NP0); 1608 mm; AEC-Q200; -55 - +125 C
-D1,1,BAT54SQ-7-F,621-BAT54SQ-7-F,https://componentsearchengine.com/part-view/BAT54SQ-7-F/Diodes%20Incorporated,Schottky Diode; Dual; Forward Voltage 800 mV; Forward Current 200 mA; SOT-23-3; AEC-Q101; -65 - +150 C (Alt: BAT854SW-QX)
-Q1,1,DMG2305UXQ-7,621-DMG2305UXQ-7,https://componentsearchengine.com/part-view/DMG2305UXQ-7/Diodes%20Incorporated,P-Channel MOSFET; AEC-Q101; -55 - +150 C
-R1; R2,2,CRCW0603100RFKEAHP,71-CRCW0603100RFKEAH,https://componentsearchengine.com/part-view/CRCW0603100RFKEAHP/Vishay,100 Ohm +/- 1%; 75 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
-C14,1,597D158X9004R2T,71-597D158X9004R2T,https://componentsearchengine.com/part-view/597D158X9004R2T/Vishay,1500 uF +/- 10 %; 4 VDC; 15 mOhm ESR; 60 uA leakage current; -55 - +125 C
-IC2,1,IS25LP128F-JBLA3,870-IS25LP128F-JBLA3,https://componentsearchengine.com/part-view/IS25LP128F-JBLA3/Integrated%20Silicon%20Solution%20Inc.,NOR flash; 128 Mbit; 133 MHz; SPI; 13.5 mA supply current; -40 C to +125 C
-S1,1,PTS810SJM250SMTR LFS,611-PTS810SJM250SMTR,https://componentsearchengine.com/part-view/PTS810SJK250SMTR%20LFS/C%20%26%20K%20COMPONENTS,Tactile switch; Non-illuminated; SMD/SMT; Straight; Oval; OFF - (ON); 50 mA; 16 VDC; Height 2.5 mm
-R3; R4,2,SG73S1JTTD1002F,660-SG73S1JTTD1002F,https://componentsearchengine.com/part-view/SG73S1JTTD1002F/KOA%20Speer,10 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
-R5; R6,2,SG73S1JTTD1001F,660-SG73S1JTTD1001F,https://componentsearchengine.com/part-view/SG73S1JTTD1001F/KOA%20Speer,1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
-LED1; LED2,2,SML-D12P8WT86C,755-SML-D12P8WT86C,https://componentsearchengine.com/part-view/SML-D12P8WT86C/ROHM%20Semiconductor,Green LED (560 nm); If 20 mA; Vf 2.2 V; AEC-Q101; -40 - +100 C
-J1,1,CLP-109-02-L-D-P-TR,200-CLP10902LDPTR,https://componentsearchengine.com/part-view/CLP-109-02-L-D-P-TR/SAMTEC,18 position; 2 row; 1.27 mm pitch; female straight surface mount header
-J2,1,DX07S016JA1R1500,656-DX07S016JA1R1500,https://componentsearchengine.com/part-view/DX07S016JA1R1500/JAE,USB C; 16 Contact
-R7; R8,2,SG73P1JTTD5101F,660-SG73P1JTTD5101F,https://componentsearchengine.com/model-request/SG73P1JTTD5101F/KOA%20Speer,5.1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
-IC3,1,TLV73333PQDBVRQ1,595-TLV73333PQDBVRQ1,https://componentsearchengine.com/part-view/TLV73333PQDBVRQ1/Texas%20Instruments,LDO 5 V to 3.3 V
-D2,1,BAT54W-HG3-18,78-BAT54W-HG3-18,https://componentsearchengine.com/part-view/BAT54W-HG3-18/Vishay,Schottky Diode; Single; Forward Voltage 240 mV; Forward Current 200 mA; SOD-123-2; AEC-Q101; -55 - +125 C
-J3; J4,2,CES-116-02-G-S,200-CES11602GS,https://componentsearchengine.com/part-view/CES-116-02-G-S/SAMTEC,Long female headers; 16 pin
-J5; J6; J7; J8,4,CES-104-02-G-S,200-CES10402GS,https://componentsearchengine.com/part-view/CES-104-02-G-S/SAMTEC,Long female headers; 4 pin
+label,count,id,mouser,digikey,url,description
+IC1,1,STM32L496VGT3,511-STM32L496VGT3,497-17175-ND,https://componentsearchengine.com/part-view/STM32L496VGT3/STMicroelectronics,ARM Cortex M4; 32 bit; 80 MHz; 1 MB program memory; 320 kB data RAM; 12 bit ADC; 83 I/O; 1.71 V to 3.6 V; -40 C to +125 C
+C1,1,GRT188C71C475KE13D,81-GRT188C71C475KE13,490-GRT188C71C475KE13DCT-ND,https://componentsearchengine.com/part-view/GRT188C71C475KE13D/Murata%20Electronics,4.7 uF +/- 10 %; 16 VDC; X7S; 1608 mm; AEC-Q200; -55 - +125 C
+C2; C3; C4; C5; C6; C7; C8; C9,8,0603YC104K4T2A,581-0603YC104K4,478-KAM15AR71C104KTCT-ND,https://componentsearchengine.com/part-view/0603YC104K4T2A/Kyocera%20AVX,0.1 uF (100 nF) +/- 10 %; 16 VDC; X7R; 1608 mm; AEC-Q200; -55 - +125 C
+Y1,1,ABM8AIG-16.000MHz-12-2Z-T,815-ABM8AIG16122ZT,535-13386-1-ND,https://componentsearchengine.com/part-view/ABM8AIG-16.000MHZ-12-2Z-T/ABRACON,16 MHz; 12 pF; 20 PPM tolerance; 50 PPM frequency stability; 10 uW drive level; AEC-Q200; -40 - +125 C
+Y2,1,ABS07AIG-32.768KHZ-T,815-S07AIG-32.768T,535-ABS07AIG-32.768KHZ-1-TCT-ND,https://componentsearchengine.com/part-view/ABS07AIG-32.768KHZ-T/ABRACON,32.768 kHz; 12.5 pF; 20 PPM tolerance; 100 nW drive level; AEC-Q200; -40 - +125 C
+C10; C11; C12; C13,4,GCM1885C2A200JA16D,81-GCM1885C2A200JA6D,490-11157-1-ND,https://componentsearchengine.com/part-view/GCM1885C2A200JA16D/Murata%20Electronics,20 pF +/- 5 %; 100 VDC; C0G (NP0); 1608 mm; AEC-Q200; -55 - +125 C
+D1,1,BAT54SQ-7-F,621-BAT54SQ-7-F,31-BAT54SQ-7-FCT-ND,https://componentsearchengine.com/part-view/BAT54SQ-7-F/Diodes%20Incorporated,Schottky Diode; Dual; Forward Voltage 800 mV; Forward Current 200 mA; SOT-23-3; AEC-Q101; -65 - +150 C (Alt: BAT854SW-QX)
+Q1,1,DMG2305UXQ-7,621-DMG2305UXQ-7,31-DMG2305UXQ-7CT-ND,https://componentsearchengine.com/part-view/DMG2305UXQ-7/Diodes%20Incorporated,P-Channel MOSFET; AEC-Q101; -55 - +150 C
+R1; R2,2,CRCW0603100RFKEAHP,71-CRCW0603100RFKEAH,541-100SCT-ND,https://componentsearchengine.com/part-view/CRCW0603100RFKEAHP/Vishay,100 Ohm +/- 1%; 75 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
+C14,1,597D158X9004R2T,71-597D158X9004R2T,718-1392-1-ND,https://componentsearchengine.com/part-view/597D158X9004R2T/Vishay,1500 uF +/- 10 %; 4 VDC; 15 mOhm ESR; 60 uA leakage current; -55 - +125 C
+IC2,1,IS25LP128F-JBLA3,870-IS25LP128F-JBLA3,706-IS25LP128F-JBLA3-ND,https://componentsearchengine.com/part-view/IS25LP128F-JBLA3/Integrated%20Silicon%20Solution%20Inc.,NOR flash; 128 Mbit; 133 MHz; SPI; 13.5 mA supply current; -40 C to +125 C
+S1,1,PTS810SJM250SMTR LFS,611-PTS810SJM250SMTR,CKN10503CT-ND,https://componentsearchengine.com/part-view/PTS810SJK250SMTR%20LFS/C%20%26%20K%20COMPONENTS,Tactile switch; Non-illuminated; SMD/SMT; Straight; Oval; OFF - (ON); 50 mA; 16 VDC; Height 2.5 mm
+R3; R4,2,SG73S1JTTD1002F,660-SG73S1JTTD1002F,2019-SG73S1JTTD1002FCT-ND,https://componentsearchengine.com/part-view/SG73S1JTTD1002F/KOA%20Speer,10 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
+R5; R6,2,SG73S1JTTD1001F,660-SG73S1JTTD1001F,2019-SG73S1JTTD1001FCT-ND,https://componentsearchengine.com/part-view/SG73S1JTTD1001F/KOA%20Speer,1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
+LED1; LED2,2,SML-D12P8WT86C,755-SML-D12P8WT86C,SML-D12P8WT86CCT-ND,https://componentsearchengine.com/part-view/SML-D12P8WT86C/ROHM%20Semiconductor,Green LED (560 nm); If 20 mA; Vf 2.2 V; AEC-Q101; -40 - +100 C
+J1,1,CLP-109-02-L-D-P-TR,200-CLP10902LDPTR,SAM15397CT-ND,https://componentsearchengine.com/part-view/CLP-109-02-L-D-P-TR/SAMTEC,18 position; 2 row; 1.27 mm pitch; female straight surface mount header
+J2,1,DX07S016JA1R1500,656-DX07S016JA1R1500,670-DX07S016JA1R1500CT-ND,https://componentsearchengine.com/part-view/DX07S016JA1R1500/JAE,USB C; 16 Contact
+R7; R8,2,SG73P1JTTD5101F,660-SG73P1JTTD5101F,P5.1KBYCT-ND,https://componentsearchengine.com/model-request/SG73P1JTTD5101F/KOA%20Speer,5.1 kOhm +/- 1%; 50 V; 330 mW; 100 PPM/C; 1608 mm; AEC-Q200; -55 - +155 C
+IC3,1,TLV73333PQDBVRQ1,595-TLV73333PQDBVRQ1,296-TLV73333PQDBVRQ1CT-ND,https://componentsearchengine.com/part-view/TLV73333PQDBVRQ1/Texas%20Instruments,LDO 5 V to 3.3 V
+D2,1,BAT54W-HG3-18,78-BAT54W-HG3-18,112-BAT54W-HG3_A-08CT-ND,https://componentsearchengine.com/part-view/BAT54W-HG3-18/Vishay,Schottky Diode; Single; Forward Voltage 240 mV; Forward Current 200 mA; SOD-123-2; AEC-Q101; -55 - +125 C
+J3; J4,2,CES-116-02-G-S,200-CES11602GS,612-CES-116-02-G-S-ND,https://componentsearchengine.com/part-view/CES-116-02-G-S/SAMTEC,Long female headers; 16 pin
+J5; J6; J7; J8,4,CES-104-02-G-S,200-CES10402GS,612-CES-104-02-G-S-ND,https://componentsearchengine.com/part-view/CES-104-02-G-S/SAMTEC,Long female headers; 4 pin
