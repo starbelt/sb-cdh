@@ -10,6 +10,7 @@ Command and data handling (CDH) printed circuit board (PCB)
 * [footprints](footprints/README.md): Footprint files (`.kicad_mod`)
 * [gerbers](gerbers/README.md): The most recent RELEASE gerber files, unzipped
 * [kicad](kicad/README.md): KiCad project files
+* [software](software/README.md): Example software for the microcontroller (MCU)
 * [versions](versions/README.md): All VERSIONS of gerber files released for
   manufacture, each as a `.zip` file
 * [BOM.csv](BOM.csv): Bill of materials

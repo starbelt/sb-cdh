@@ -4,7 +4,7 @@ Command and data handling (CDH) board software.
 
 **Dependencies**
 
-* A cross-compiler for the CDH micocontroller unit (MCU) (i.e., AArch32
+* A cross-compiler for the CDH microcontroller unit (MCU) (i.e., AArch32
   bare-metal target)
 * A library for abstracting the MCU registers (i.e., libopencm3)
 * Tools for transferring compiled programs from the host computer to the MCU
@@ -13,7 +13,7 @@ Command and data handling (CDH) board software.
 **Setup dependencies**
 
 Bash commands assume the working directory (`pwd`) is
-`/path/to/vt-cdh-sp25/software/`.
+`/path/to/sb-cdh/software/`.
 
 ```bash
 # Download the cross-compiler appropriate for your system

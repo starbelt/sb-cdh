@@ -8,7 +8,7 @@ Scripts and other files supporting CDH software
 sudo apt install python3-venv
 sudo usermod -aG dialout $USER
 sudo shutdown --reboot now
-cd /path/to/vt-cdh-sp25/software/scripts/
+cd /path/to/sb-cdh/software/scripts/
 ./setup_dependencies.sh
 ```
 
